@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+p2p/logs/
+p2p/downloads/
+p2p/results/
+*.meta
+*.bin

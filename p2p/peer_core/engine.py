@@ -475,9 +475,7 @@ class Engine:
         """Called on the SHA-256 worker thread. contrib = {peer_hex: blocks}."""
         main = max(contrib, key=contrib.get)[:8] if contrib else None
         if ok:
-            reassigned = piece in self.scheduler.reassigned_pieces
-            self.scheduler.reassigned_pieces.discard(piece)
-            self.scheduler.piece_verified(piece)
+            reassigned = self.scheduler.piece_verified(piece)
             self.events.event("piece_verified", piece=piece, peer=main,
                               peers=sorted(p[:8] for p in contrib), reassigned=reassigned)
             frame = fr.pack_have(piece)

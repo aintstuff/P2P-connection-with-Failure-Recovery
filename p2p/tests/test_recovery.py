@@ -92,6 +92,26 @@ class TestRecovery(unittest.TestCase):
         self.assertTrue(all(peer == "A" for _, _, peer in exp))
         self.assertEqual(s.outstanding("A"), 0)
 
+    def test_timed_out_block_goes_to_another_peer(self):
+        clock, s, r = setup(n=1)
+        a = s.next_requests("A", 2)
+        clock.t += 3.1
+        r.check_request_timeouts()
+        again = s.next_requests("A", 8)
+        self.assertFalse({(x.piece, x.offset) for x in a} & {(x.piece, x.offset) for x in again})
+        b = s.next_requests("B", 8)
+        self.assertEqual({(x.piece, x.offset) for x in b}, {(x.piece, x.offset) for x in a})
+        self.assertTrue(all(x.reassigned_from == "A" for x in b))
+
+    def test_timed_out_block_retried_on_same_peer_if_only_source(self):
+        clock, s, r = setup(n=1)
+        s.remove_peer("B")
+        a = s.next_requests("A", 2)
+        clock.t += 3.1
+        r.check_request_timeouts()
+        again = s.next_requests("A", 8)
+        self.assertTrue({(x.piece, x.offset) for x in a} <= {(x.piece, x.offset) for x in again})
+
     def test_hash_fail_ban(self):
         _, _, r = setup()
         self.assertFalse(r.record_hash_fail("A"))

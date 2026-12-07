@@ -294,3 +294,18 @@ Plus one Wireshark capture of a 3-peer transfer as protocol evidence.
 - Experiment file size: 50 MB.
 - Demo: 22 Dec 2026. Feature freeze 16 Dec. Final package ready 21 Dec.
 - Each member still writes their AI-use statement for the report.
+
+---
+
+## 11. Implementation notes (v1.2 draft, Dec 8, for group review)
+
+Where the code needed a decision the text above did not make, or had to differ from it:
+
+1. **Duplicate connections (4.3 step 3).** "Close the new one" fails when two peers dial each other at the same moment: each side may close a different connection and both are lost. Both sides instead keep the connection opened by the peer with the **lower peer_id**, and close the other.
+2. **Handshake order.** The dialling side sends HANDSHAKE first. The accepting side replies only after checking the remote handshake (info_hash, not itself, not banned), so a banned peer gets nothing. BITFIELD follows as specified.
+3. **Piece selection order (4.4).** Rarest-first or sequential decides which **new** piece to start. Before that, a peer first continues pieces it is already downloading, then pieces left half-finished by a dead or timed-out peer. After that, near the end, it helps with pieces other peers are still downloading. This keeps most pieces on one sender, so a hash failure is blamed correctly, and it finishes recovered pieces first. A released block is not re-requested from the peer that held it while another connected peer has the piece.
+4. **Hash-fail blame (5).** Every peer that sent blocks of a failed piece gets one fail, and the piece is then avoided for those peers while another source has it.
+5. **Upload limit.** `--upload-limit` caps the whole peer process (one token bucket shared by all connections). Keep-alives are still sent while a connection waits for tokens.
+6. **Rate limits.** Failure-triggered `update` announces are sent at most once per second. Redialling a peer that failed or dropped us backs off from 1 s up to 30 s.
+7. **Extra log events and fields (6).** `progress` (have, num_pieces, peers, min_avail; every 1 s, for E6), `request_timeout`, `peer_banned`, `stop`. `peer_dead.reason` can also be `protocol`; duplicate-connection closes are not logged as `peer_dead`. `piece_verified` carries `peers` and `reassigned` (true if a block of the piece was re-requested after a failure; use it for recovery time).
+8. **Extra files.** `common/eventlog.py` (JSONL logger shared by peers, the HTTP client and the runner), `tests/__init__.py`, `tests/test_tracker.py`, `tests/test_e2e.py`.

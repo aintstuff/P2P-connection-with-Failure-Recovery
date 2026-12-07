@@ -213,7 +213,10 @@ class Scheduler:
             for group in (sorted(own), self._order(orphan), self._order(new), self._order(shared)):
                 for p in group:
                     for o in self._free_blocks(p):
-                        prev = self.released_from.pop((p, o), None)
+                        prev = self.released_from.get((p, o))
+                        if prev == peer and self._others_have(peer, p):
+                            continue    # timed out on this peer: re-request elsewhere (SPEC 5)
+                        self.released_from.pop((p, o), None)
                         if prev is not None and prev != peer:
                             self.reassigned_pieces.add(p)
                         self.reserve(peer, p, o)
@@ -222,6 +225,9 @@ class Scheduler:
                         if len(out) >= n:
                             return out
         return out
+
+    def _others_have(self, peer, p):
+        return any(h[p] for q, h in self.peer_has.items() if q != peer)
 
     def _was_released(self, p):
         return any(k[0] == p for k in self.released_from)
@@ -252,12 +258,17 @@ class Scheduler:
                 self.pending[piece] = True
             return BlockResult(True, complete, cancel)
 
-    def piece_verified(self, piece):
+    def piece_verified(self, piece) -> bool:
+        """Mark a piece verified. Returns True if any of its blocks had been
+        reassigned from another peer (used for the recovery-time metric)."""
         with self.lock:
+            reassigned = piece in self.reassigned_pieces
+            self.reassigned_pieces.discard(piece)
             self.have[piece] = True
             self.pending[piece] = False
             self.received[piece].clear()
             self.avoid.pop(piece, None)
+            return reassigned
 
     def piece_failed(self, piece, bad_peers=()):
         """Hash mismatch: forget the received blocks so the piece is fetched again,

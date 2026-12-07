@@ -74,6 +74,7 @@ class Scheduler:
     # ------------------------------------------------------------------ peers
 
     def add_peer(self, peer, have=None):
+        """Register a connected peer. Only registered peers get availability/requests."""
         with self.lock:
             if peer not in self.peer_has:
                 self.peer_has[peer] = [False] * self.n
@@ -87,8 +88,7 @@ class Scheduler:
                 raise ValueError("bitfield length mismatch")
             old = self.peer_has.get(peer)
             if old is None:
-                self.add_peer(peer)
-                old = self.peer_has[peer]
+                return          # unknown or already removed peer: ignore late frames
             for i in range(self.n):
                 if old[i] != bool(have[i]):
                     self.availability[i] += 1 if have[i] else -1
@@ -98,7 +98,7 @@ class Scheduler:
         """HAVE received."""
         with self.lock:
             if peer not in self.peer_has:
-                self.add_peer(peer)
+                return          # unknown or already removed peer: ignore late frames
             if not 0 <= piece < self.n:
                 raise ValueError(f"bad piece {piece}")
             if not self.peer_has[peer][piece]:

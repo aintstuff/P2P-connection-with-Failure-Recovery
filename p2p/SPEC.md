@@ -1,4 +1,6 @@
-# Peer-to-Peer File Transfer with Failure Recovery: SPEC v1.0
+# Peer-to-Peer File Transfer with Failure Recovery: SPEC v1.1
+
+**Changes in v1.1 (Dec 7):** importable package layout (`peer_core/`), test hooks `--upload-limit`, `--policy` and `--corrupt-rate`, sequential policy for comparison, silent-failure handling, experiments E0 to E6 matching the instructor's requirements, open decisions closed. Demo: **22 Dec 2026**.
 
 **This file is the single source of truth.** Paste it into every AI prompt. If code and spec disagree, fix the spec first (tell the group), then the code.
 
@@ -21,6 +23,9 @@ Python 3.11, standard library only (`socket, threading, struct, hashlib, json, a
 | `ANNOUNCE_INTERVAL` | 5 s | Periodic tracker announce |
 | `TRACKER_PEER_EXPIRY` | 15 s | Tracker drops peers silent for this long (3 x interval) |
 | `MAX_HASH_FAILS_PER_PEER` | 3 | Then disconnect and ignore that peer |
+| `DEFAULT_UPLOAD_LIMIT` | 0 (unlimited) | Bytes/s per peer, token bucket. Experiments use 1250000 (10 Mbit/s) so a single source is the bottleneck |
+| `DEFAULT_POLICY` | `rarest` | `rarest` or `sequential` |
+| `DEFAULT_CORRUPT_RATE` | 0.0 | Test hook only: fraction of PIECE blocks this peer sends with flipped bytes |
 
 > Note: the original proposal said keep-alive every 1.0 s with 3 missed. That gives 3 s detection and contradicts OBJ-3 (< 2.0 s). Fixed here: 0.5 s x 3 = 1.5 s.
 
@@ -156,6 +161,7 @@ No choking in the compulsory scope: every peer serves every request. (Choke/unch
 
 - Maintain `availability[i]` = number of connected peers whose bitfield has piece *i*. Update it on BITFIELD, HAVE, and disconnect.
 - Among pieces we lack, are not fully reserved, and are held by at least one connected peer, choose the one with the lowest `availability` (break ties randomly).
+- **Sequential policy** (`--policy sequential`, for comparison only): choose the lowest-index piece we lack that a connected peer has. Everything else (reservations, recovery) is identical, so only the selection rule differs.
 - **Global reservation table**: `reserved[(piece, offset)] = (peer_id, time_sent)`. A block is never requested from two peers at once, except in optional end-game mode.
 
 ---
@@ -170,6 +176,10 @@ No choking in the compulsory scope: every peer serves every request. (Choke/unch
 | Peer declared dead | (1) Release **every** reservation held by that peer. (2) Subtract its bitfield from `availability`. (3) Send an immediate `update` announce to get fresh peers. (4) Reschedule the released blocks. |
 | Piece fails SHA-256 | Discard the piece, add 1 hash fail for that peer, re-request. At `MAX_HASH_FAILS_PER_PEER`: disconnect and ban for this run. |
 | All peers lost | Keep announcing every 1 s until peers are found. Never exit with a partial file unless the user quits. |
+
+Two kinds of failure must both be handled and demonstrated:
+- **Crash** (`kill -9`): the OS closes the socket, so the other side sees EOF or a reset at once. Detection is near-instant and does not depend on the heartbeat.
+- **Silent failure** (process frozen with `kill -STOP`, or its link cut with netem `loss 100%` / Mininet `link down`): no EOF arrives. Only the `PEER_TIMEOUT` heartbeat rule detects it, in about 1.5 s.
 
 Heartbeat: a sender thread (or timer) sends KEEP-ALIVE whenever nothing has been sent for `KEEPALIVE_INTERVAL`. The receiver updates `last_recv` on **any** frame, not just KEEP-ALIVE.
 
@@ -194,6 +204,9 @@ Each node writes JSON lines to `logs/<peer_id[:8]>.jsonl`, one event per line:
 | `piece_verified` / `piece_hash_fail` | `piece`, `peer` |
 | `bytes` | `sent_payload`, `sent_total`, `recv_payload`, `recv_total` (logged every 1 s; used for the protocol-overhead OBJ-4: `(total - payload) / total`) |
 | `complete` | `elapsed`, `file_hash_ok` |
+| `kill` | written by the experiment runner (not a peer) at the moment it kills or freezes a peer: `target`, `mode` (`crash`/`silent`) |
+
+Every event (peers and runner) also carries `wall` = `time.time()`. `t` values come from different processes and cannot be subtracted across them, so detection time = `peer_dead.wall` minus `kill.wall` (all processes share one host clock: localhost or one Mininet VM).
 
 Failure-recovery time = `peer_dead.t` to the first `piece_verified` that came from a reassigned request.
 
@@ -206,7 +219,12 @@ python tracker.py --port 9000
 python chunker.py create <file> --tracker 127.0.0.1:9000 --out <file>.meta
 python peer.py seed  --meta <file>.meta --file <file> --port 7001
 python peer.py leech --meta <file>.meta --out ./downloads --port 7002
-python http_baseline.py serve <file> --port 8000      # baseline comparison
+# optional on both seed and leech:
+#   --upload-limit <bytes/s>   (default 0 = unlimited)
+#   --policy rarest|sequential (default rarest)
+#   --corrupt-rate <0..1>      (test hook, default 0)
+#   --log-dir ./logs
+python http_baseline.py serve <file> --port 8000 --upload-limit <bytes/s>   # baseline comparison
 python http_baseline.py fetch http://127.0.0.1:8000/<file> --out ./downloads
 ```
 
@@ -217,6 +235,8 @@ python http_baseline.py fetch http://127.0.0.1:8000/<file> --out ./downloads
 ```
 p2p/
   SPEC.md
+  README.md             # setup, usage, experiments, limitations   [A]
+  requirements.txt      # matplotlib (analysis only); runtime is stdlib  [A]
   common/
     constants.py        # section 0                              [A]
     framing.py          # recv_exact, pack/unpack messages        [A]
@@ -224,14 +244,16 @@ p2p/
   tracker.py            # section 3                               [A]
   chunker.py            # create .meta                            [A]
   peer.py               # CLI entry                               [B]
-  peer/
+  peer_core/            # NOT peer/ (clashes with peer.py) and NOT peer-core/ (hyphen is not importable)
+    __init__.py
     engine.py           # connections, state machine              [B]
     scheduler.py        # rarest-first, reservations              [B]
     storage.py          # piece file I/O, SHA-256 worker thread   [B]
   recovery.py           # section 5: heartbeat + reassignment     [C]
-  http_baseline.py      # baseline server/client                  [C]
+  http_baseline.py      # baseline server/client (no leading space in the filename!)  [A]
   bench/
-    netem.sh            # tc netem: loss, latency                 [C]
+    netem.py            # wraps tc netem / Mininet link settings    [C]
+    topo.py             # Mininet topology: 1 switch, N hosts, per-link bw/delay/loss  [C]
     run_experiments.py  # runs scenarios, collects logs           [C]
     analyze.py          # graphs and tables                       [C]
   tests/
@@ -247,21 +269,28 @@ Interfaces B and C must agree on (small, fix on Day 1):
 
 ---
 
-## 9. Evaluation scenarios (from the proposal, with exact settings)
+## 9. Evaluation scenarios (instructor requirements + proposal)
 
-| ID | Setup | Command notes |
-|---|---|---|
-| Baseline | HTTP server, N = 1, 3, 5 clients | `http_baseline.py` |
-| S1 Normal swarm | 1 seeder + 5 leechers | 50 MB file, 5 repeats |
-| S2 Jitter | S1 + `tc qdisc add dev <if> root netem loss 5% delay 50ms` | verify `file_hash_ok` for all leechers |
-| S3 Seeder failure | S1, kill seeder when the first leecher passes 50% | measure recovery time and completion |
+Default file: 50 MB random data. Every peer and the baseline server run with `--upload-limit 1250000` (10 Mbit/s) unless stated. Run each scenario **5 times**; report mean and standard deviation. Every run checks `file_hash_ok` for every leecher.
 
-Run each scenario at least **3 times** and report the mean and spread.
+| ID | Required by | Setup | Metrics |
+|---|---|---|---|
+| E0 Baseline | Proposal | HTTP server, N = 1, 3, 5 clients | completion time per client |
+| E1 One vs several peers | **Instructor** | 1 leecher downloads from 1, then 2, then 4 complete peers | completion time, throughput, bytes from each source |
+| E2 Swarm scaling | Proposal (OBJ-1) | 1 seeder + N = 2, 4, 6, 8 leechers | time until last peer completes; compare with E0 |
+| E3a Peer crash | **Instructor** (OBJ-3) | 1 seeder + 4 leechers; `kill -9` a serving leecher at 50% | detection time, recovery time, completion time vs no-failure run, reassigned blocks |
+| E3b Silent failure | OBJ-3 | as E3a, but `kill -STOP` or cut the link | same as E3a; detection should be about 1.5 s |
+| E3c Seeder failure | Proposal | kill the seeder once scrape/availability shows every piece exists among leechers | all leechers still complete |
+| E4 Loss and latency | Proposal (OBJ-2) | netem loss 0/1/5 %, delay 0/50/100 ms | completion time, TCP retransmissions (from capture), hash ok |
+| E5 Integrity | OBJ-2 | one peer with `--corrupt-rate 0.1` | `piece_hash_fail` count, re-fetches, final hash ok, ban after 3 fails |
+| E6 Policy | Instructor (extension) | `--policy sequential` vs `rarest`, seeder leaves at 60% | completion, peers finished, min piece availability over time |
+| OBJ-4 Overhead | Proposal | from E2 `bytes` events | `(total - payload) / total` |
 
----
+Plus one Wireshark capture of a 3-peer transfer as protocol evidence.
 
-## 10. Open decisions (confirm on Day 1, then delete this section)
+## 10. Decisions (closed Dec 7)
 
-- [ ] Mininet or multi-process on localhost with netem on `lo`? (Default: localhost first, Mininet only if time remains.)
-- [ ] File size for experiments: 50 MB (default).
-- [ ] Each member's AI-use policy statement for the report.
+- Development and unit tests: multi-process on localhost. Experiments with network conditions: **Mininet on the Ubuntu VM** (per-link bandwidth, delay and loss; netem on `lo` would slow every peer equally).
+- Experiment file size: 50 MB.
+- Demo: 22 Dec 2026. Feature freeze 16 Dec. Final package ready 21 Dec.
+- Each member still writes their AI-use statement for the report.

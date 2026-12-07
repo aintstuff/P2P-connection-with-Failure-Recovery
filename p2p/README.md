@@ -1,0 +1,62 @@
+# P2P File Transfer with Failure Recovery
+
+BitTorrent-style swarm in pure Python 3.11+ (standard library only). Protocol and design: see [SPEC.md](SPEC.md), the single source of truth.
+
+## Quick start (localhost)
+
+Run every command from this `p2p/` directory.
+
+```bash
+python -c "import os; open('video.bin','wb').write(os.urandom(50*1024*1024))"   # 50 MB test file
+python chunker.py create video.bin --tracker 127.0.0.1:9000 --out video.bin.meta
+
+python tracker.py --port 9000
+python peer.py seed  --meta video.bin.meta --file video.bin --port 7001
+python peer.py leech --meta video.bin.meta --out ./downloads/a --port 7002
+python peer.py leech --meta video.bin.meta --out ./downloads/b --port 7003
+```
+
+Optional on `seed` and `leech`:
+
+| Flag | Default | Meaning |
+|---|---|---|
+| `--upload-limit` | 0 | bytes/s for the whole peer process (token bucket); experiments use 1250000 |
+| `--policy` | rarest | `rarest` or `sequential` |
+| `--corrupt-rate` | 0 | test hook: fraction of sent blocks with a flipped byte |
+| `--log-dir` | ./logs | JSONL event log `<peer_id[:8]>.jsonl` (SPEC 6) |
+| `--linger` | none | exit this many seconds after completing (default: seed until Ctrl+C) |
+
+A leecher that finishes keeps seeding. Restarting a leecher with the same `--out` resumes: pieces already on disk are verified and kept.
+
+HTTP baseline (E0):
+
+```bash
+python http_baseline.py serve video.bin --port 8000 --upload-limit 1250000
+python http_baseline.py fetch http://127.0.0.1:8000/video.bin --out ./downloads/h --meta video.bin.meta
+```
+
+## Tests
+
+```bash
+python -m unittest discover -s tests -t . -v
+```
+
+`test_e2e.py` starts real processes and hard-kills a leecher (about 10 s). Set `P2P_SKIP_E2E=1` to skip it.
+
+## Failure handling, in short
+
+| Failure | Detected by | Time |
+|---|---|---|
+| Crash (`kill -9`) | EOF / connection reset | immediate |
+| Silent (`kill -STOP`, link down) | no frame for `PEER_TIMEOUT` (keep-alive every 0.5 s) | about 1.5 s |
+| Slow block | `REQUEST_TIMEOUT` 3 s | 3 s |
+| Corrupt data | SHA-256 per piece; ban after 3 failures | per piece |
+
+When a peer dies, every block it held is released and re-requested from other peers, its bitfield is removed from availability, and the tracker is asked for fresh peers at once.
+
+## Notes and limitations
+
+- `--upload-limit` caps the peer **process** in total, not each connection.
+- Redialling a peer that dropped us backs off from 1 s up to 30 s. Immediate re-announces are limited to one per second.
+- An incoming connection gets our handshake only after its own handshake checks out, so banned peers are dropped silently.
+- No choking and no end-game mode (both optional in the spec).

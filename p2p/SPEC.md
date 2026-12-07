@@ -1,0 +1,267 @@
+# Peer-to-Peer File Transfer with Failure Recovery: SPEC v1.0
+
+**This file is the single source of truth.** Paste it into every AI prompt. If code and spec disagree, fix the spec first (tell the group), then the code.
+
+Python 3.11, standard library only (`socket, threading, struct, hashlib, json, argparse, queue, time, logging`).
+
+---
+
+## 0. Constants (put these in `common/constants.py`, import everywhere)
+
+| Name | Value | Notes |
+|---|---|---|
+| `PIECE_SIZE` | 524288 (512 KiB) | Last piece may be smaller |
+| `BLOCK_SIZE` | 16384 (16 KiB) | Unit of REQUEST/PIECE. A piece = up to 32 blocks |
+| `MAX_FRAME_LEN` | 1048576 (1 MiB) | Reject and disconnect on anything bigger |
+| `KEEPALIVE_INTERVAL` | 0.5 s | Send KEEP-ALIVE if nothing was sent for this long |
+| `PEER_TIMEOUT` | 1.5 s | No frame received for this long means peer is dead (3 missed keep-alives, satisfies OBJ-3 under 2.0 s) |
+| `CONNECT_TIMEOUT` | 1.0 s | |
+| `REQUEST_TIMEOUT` | 3.0 s | Block not delivered in this time: release and re-request elsewhere |
+| `PIPELINE_DEPTH` | 8 | Max outstanding block requests per peer |
+| `ANNOUNCE_INTERVAL` | 5 s | Periodic tracker announce |
+| `TRACKER_PEER_EXPIRY` | 15 s | Tracker drops peers silent for this long (3 x interval) |
+| `MAX_HASH_FAILS_PER_PEER` | 3 | Then disconnect and ignore that peer |
+
+> Note: the original proposal said keep-alive every 1.0 s with 3 missed. That gives 3 s detection and contradicts OBJ-3 (< 2.0 s). Fixed here: 0.5 s x 3 = 1.5 s.
+
+---
+
+## 1. Identifiers
+
+- **peer_id**: 20 random bytes, generated at startup. In JSON it is a 40-char lowercase hex string.
+- **info_hash**: 20 bytes = first 20 bytes of `SHA-256(concatenation of all raw 32-byte piece hashes)`. In JSON it is a 40-char hex string. It identifies the swarm.
+- **Piece hash**: full SHA-256 (32 bytes), hex (64 chars) in the manifest.
+
+---
+
+## 2. Manifest file (`<name>.meta`, UTF-8 JSON)
+
+Created by `python chunker.py create <file> --tracker host:port`.
+
+```json
+{
+  "version": 1,
+  "name": "video.bin",
+  "length": 52428800,
+  "piece_length": 524288,
+  "num_pieces": 100,
+  "pieces": ["<64-hex sha256 of piece 0>", "...", "<piece 99>"],
+  "file_sha256": "<64-hex sha256 of whole file>",
+  "info_hash": "<40-hex>",
+  "tracker": "127.0.0.1:9000"
+}
+```
+
+Rules:
+- `num_pieces = ceil(length / piece_length)`; `len(pieces) == num_pieces`.
+- Last piece length = `length - piece_length * (num_pieces - 1)`.
+- A peer must recompute `info_hash` from `pieces` on load and reject the manifest on mismatch.
+- Final check after download: whole-file SHA-256 must equal `file_sha256` (OBJ-2).
+
+---
+
+## 3. Tracker protocol (JSON over TCP)
+
+- Default port **9000**.
+- **One request per connection**: client connects, sends one JSON object followed by `\n`, tracker replies with one JSON object followed by `\n`, then closes. Max line size 64 KiB.
+- All responses contain `"ok": true|false`. On failure: `{"ok": false, "error": "<message>"}`.
+- The tracker takes the peer's IP from the socket's remote address. Clients only send their listening `port`.
+
+### 3.1 `announce`
+
+Request:
+```json
+{
+  "type": "announce",
+  "info_hash": "<40-hex>",
+  "peer_id": "<40-hex>",
+  "port": 7001,
+  "event": "started",
+  "pieces_have": 0,
+  "pieces_total": 100
+}
+```
+`event` is one of:
+- `started`: first announce
+- `update`: periodic, and also immediately after a peer failure (this is peer rediscovery)
+- `completed`: peer now has all pieces (becomes a seeder)
+- `stopped`: clean shutdown, tracker removes the peer
+
+Response:
+```json
+{
+  "ok": true,
+  "interval": 5,
+  "peers": [
+    {"peer_id": "<40-hex>", "ip": "10.0.0.2", "port": 7002, "seeder": true}
+  ]
+}
+```
+- `peers` excludes the requester. Return at most 50, in random order.
+- `seeder` is `true` when `pieces_have == pieces_total`.
+
+### 3.2 `scrape`
+
+Request: `{"type": "scrape", "info_hash": "<40-hex>"}`
+
+Response: `{"ok": true, "seeders": 1, "leechers": 4, "total_peers": 5}`
+
+### 3.3 Tracker behaviour
+
+- State: `swarms[info_hash][peer_id] = {ip, port, pieces_have, pieces_total, last_seen}` guarded by a lock.
+- Background thread every 1 s deletes peers with `now - last_seen > TRACKER_PEER_EXPIRY`.
+- Unknown `type` or malformed JSON returns an error response, and the tracker never crashes.
+- The tracker never touches file data.
+
+---
+
+## 4. Peer wire protocol (TCP)
+
+### 4.1 Frame format
+
+```
++----------------+-------------+-------------------+
+| Length (4B)    | Msg ID (1B) | Payload (Length-1)|
+| big-endian u32 |             |                   |
++----------------+-------------+-------------------+
+```
+- `Length` = 1 + payload size (it counts the ID byte but not itself). A KEEP-ALIVE has `Length = 1`.
+- `struct` formats: header `">IB"`. Always **read exactly N bytes in a loop** (`recv` may return fewer; this is the #1 bug source). Provide a `recv_exact(sock, n)` helper.
+- If `Length == 0` or `Length > MAX_FRAME_LEN`: close the connection.
+
+### 4.2 Messages
+
+| ID | Name | Payload | struct fmt | Meaning |
+|---|---|---|---|---|
+| `0x00` | HANDSHAKE | `[20B info_hash][20B peer_id]` | `">20s20s"` | Sent first by both sides. Info_hash mismatch: close. |
+| `0x01` | BITFIELD | `[ceil(num_pieces/8) bytes]` | raw bytes | Which pieces the sender has. Bit for piece *i* is bit `7-(i%8)` of byte `i//8` (MSB first). Sent once right after handshake. |
+| `0x02` | REQUEST | `[4B piece][4B offset][4B length]` | `">III"` | Ask for a block. `offset` is a multiple of `BLOCK_SIZE`; `length <= BLOCK_SIZE`. |
+| `0x03` | PIECE | `[4B piece][4B offset][data]` | `">II"` + raw | Delivers one block. Data length = Length - 9. |
+| `0x04` | KEEP-ALIVE | empty | none | Heartbeat. |
+| `0x05` | CANCEL | `[4B piece][4B offset]` | `">II"` | Withdraw a request (block already arrived from another peer). |
+| `0x06` | HAVE | `[4B piece]` | `">I"` | Sender just verified a new piece. **Added**: the proposal mentions HAVE but the table lacked it. |
+
+### 4.3 Connection lifecycle
+
+1. Leecher gets peers from tracker, opens TCP to each (timeout `CONNECT_TIMEOUT`).
+2. Both sides send HANDSHAKE, then BITFIELD. Seeders send an all-ones bitfield.
+3. Dedupe: if a connection to that `peer_id` already exists, close the new one.
+4. Downloader sends REQUESTs (up to `PIPELINE_DEPTH` per peer), the other side replies with PIECE.
+5. When a piece is complete, verify SHA-256. If it matches, write it to disk, mark it in the bitfield, and broadcast HAVE to all connected peers. If it fails, discard the piece, count a hash failure against the sender, and release the piece for re-request (prefer a different peer).
+6. On completion: verify whole-file hash, announce `completed`, keep serving as a seeder.
+
+No choking in the compulsory scope: every peer serves every request. (Choke/unchoke is an optional extension and would use IDs `0x07` and `0x08`.)
+
+### 4.4 Piece selection (Rarest-First)
+
+- Maintain `availability[i]` = number of connected peers whose bitfield has piece *i*. Update it on BITFIELD, HAVE, and disconnect.
+- Among pieces we lack, are not fully reserved, and are held by at least one connected peer, choose the one with the lowest `availability` (break ties randomly).
+- **Global reservation table**: `reserved[(piece, offset)] = (peer_id, time_sent)`. A block is never requested from two peers at once, except in optional end-game mode.
+
+---
+
+## 5. Failure recovery rules (the core feature)
+
+| Trigger | Action |
+|---|---|
+| No frame received from a peer for `PEER_TIMEOUT` (1.5 s) | Mark peer dead. Close the socket. |
+| `recv` or `send` raises (reset, broken pipe, EOF) | Same as above. |
+| Block outstanding longer than `REQUEST_TIMEOUT` | Release that reservation. Re-request from another peer. |
+| Peer declared dead | (1) Release **every** reservation held by that peer. (2) Subtract its bitfield from `availability`. (3) Send an immediate `update` announce to get fresh peers. (4) Reschedule the released blocks. |
+| Piece fails SHA-256 | Discard the piece, add 1 hash fail for that peer, re-request. At `MAX_HASH_FAILS_PER_PEER`: disconnect and ban for this run. |
+| All peers lost | Keep announcing every 1 s until peers are found. Never exit with a partial file unless the user quits. |
+
+Heartbeat: a sender thread (or timer) sends KEEP-ALIVE whenever nothing has been sent for `KEEPALIVE_INTERVAL`. The receiver updates `last_recv` on **any** frame, not just KEEP-ALIVE.
+
+Success criterion: after a seeder is killed at 50%, the leechers complete the file from each other's pieces, and the hash matches.
+
+---
+
+## 6. Logging and metrics (so benchmarking is easy)
+
+Each node writes JSON lines to `logs/<peer_id[:8]>.jsonl`, one event per line:
+
+```json
+{"t": 12.345, "node": "a1b2c3d4", "event": "piece_verified", "piece": 17}
+```
+`t` is seconds since process start, from `time.monotonic()`. Required events:
+
+| event | extra fields |
+|---|---|
+| `start` | role (`seeder`/`leecher`), `num_pieces` |
+| `peer_connected` / `peer_dead` | `peer`, `reason` (`timeout`/`reset`/`hash_fail`) |
+| `request_reassigned` | `piece`, `offset`, `from`, `to` |
+| `piece_verified` / `piece_hash_fail` | `piece`, `peer` |
+| `bytes` | `sent_payload`, `sent_total`, `recv_payload`, `recv_total` (logged every 1 s; used for the protocol-overhead OBJ-4: `(total - payload) / total`) |
+| `complete` | `elapsed`, `file_hash_ok` |
+
+Failure-recovery time = `peer_dead.t` to the first `piece_verified` that came from a reassigned request.
+
+---
+
+## 7. CLI
+
+```
+python tracker.py --port 9000
+python chunker.py create <file> --tracker 127.0.0.1:9000 --out <file>.meta
+python peer.py seed  --meta <file>.meta --file <file> --port 7001
+python peer.py leech --meta <file>.meta --out ./downloads --port 7002
+python http_baseline.py serve <file> --port 8000      # baseline comparison
+python http_baseline.py fetch http://127.0.0.1:8000/<file> --out ./downloads
+```
+
+---
+
+## 8. Repo layout and ownership
+
+```
+p2p/
+  SPEC.md
+  common/
+    constants.py        # section 0                              [A]
+    framing.py          # recv_exact, pack/unpack messages        [A]
+    manifest.py         # load/verify .meta, info_hash            [A]
+  tracker.py            # section 3                               [A]
+  chunker.py            # create .meta                            [A]
+  peer.py               # CLI entry                               [B]
+  peer/
+    engine.py           # connections, state machine              [B]
+    scheduler.py        # rarest-first, reservations              [B]
+    storage.py          # piece file I/O, SHA-256 worker thread   [B]
+  recovery.py           # section 5: heartbeat + reassignment     [C]
+  http_baseline.py      # baseline server/client                  [C]
+  bench/
+    netem.sh            # tc netem: loss, latency                 [C]
+    run_experiments.py  # runs scenarios, collects logs           [C]
+    analyze.py          # graphs and tables                       [C]
+  tests/
+    test_framing.py     # round-trip every message type           [A]
+    test_scheduler.py   # rarest-first, reservations              [B]
+    test_recovery.py    # kill a mock peer, check reassignment    [C]
+```
+**One owner per file.** If you need a change in someone else's file, ask them (or open a short note in the group chat).
+
+Interfaces B and C must agree on (small, fix on Day 1):
+- `recovery.py` exposes: `on_frame_received(peer_id)`, `check_timeouts() -> list[peer_id]` (dead peers), and `release_peer(peer_id) -> list[(piece, offset)]`.
+- The scheduler exposes: `reserve(peer_id, piece, offset)`, `release(piece, offset)`, `release_all(peer_id)`, `next_requests(peer_id, n)`.
+
+---
+
+## 9. Evaluation scenarios (from the proposal, with exact settings)
+
+| ID | Setup | Command notes |
+|---|---|---|
+| Baseline | HTTP server, N = 1, 3, 5 clients | `http_baseline.py` |
+| S1 Normal swarm | 1 seeder + 5 leechers | 50 MB file, 5 repeats |
+| S2 Jitter | S1 + `tc qdisc add dev <if> root netem loss 5% delay 50ms` | verify `file_hash_ok` for all leechers |
+| S3 Seeder failure | S1, kill seeder when the first leecher passes 50% | measure recovery time and completion |
+
+Run each scenario at least **3 times** and report the mean and spread.
+
+---
+
+## 10. Open decisions (confirm on Day 1, then delete this section)
+
+- [ ] Mininet or multi-process on localhost with netem on `lo`? (Default: localhost first, Mininet only if time remains.)
+- [ ] File size for experiments: 50 MB (default).
+- [ ] Each member's AI-use policy statement for the report.

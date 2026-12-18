@@ -1,0 +1,7 @@
+2026-12-18 06:02:09,725 peer INFO leecher 6427f014 listening on port 7001 (0/100 pieces)
+2026-12-18 06:02:09,738 peer INFO connected 7ba820cf (out 10.0.0.1:7001)
+2026-12-18 06:02:09,742 peer INFO connected 06fee46e (in 10.0.0.4:54574)
+2026-12-18 06:02:09,744 peer INFO connected 6d42af7a (in 10.0.0.5:51730)
+2026-12-18 06:02:09,791 peer INFO connected e5926099 (in 10.0.0.3:49152)
+2026-12-18 06:02:57,000 peer WARNING peer 7ba820cf dead (reset), released 3 blocks
+2026-12-18 06:02:57,344 peer INFO download complete in 47.62 s, file SHA-256 OK; now seeding

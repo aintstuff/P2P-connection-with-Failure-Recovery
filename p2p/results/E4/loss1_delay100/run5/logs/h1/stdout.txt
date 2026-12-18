@@ -1,0 +1,13 @@
+2026-12-18 06:40:29,299 peer INFO seeder 2ab529a0 listening on port 7001 (20/20 pieces)
+2026-12-18 06:40:30,571 peer INFO connected 60b1534b (in 10.0.0.3:55410)
+2026-12-18 06:40:30,582 peer INFO connected 352f80c4 (in 10.0.0.5:48474)
+2026-12-18 06:40:30,582 peer INFO connected cf40df00 (in 10.0.0.4:47526)
+2026-12-18 06:40:30,590 peer INFO connected e17b64f5 (in 10.0.0.2:34342)
+2026-12-18 06:40:33,007 peer WARNING peer 352f80c4 dead (timeout), released 0 blocks
+2026-12-18 06:40:33,762 peer WARNING peer 60b1534b dead (reset), released 0 blocks
+2026-12-18 06:40:37,848 peer INFO connected 352f80c4 (in 10.0.0.5:51870)
+2026-12-18 06:40:38,048 peer INFO connected 60b1534b (in 10.0.0.3:60842)
+2026-12-18 06:40:50,572 peer WARNING peer 60b1534b dead (timeout), released 0 blocks
+2026-12-18 06:40:57,664 peer INFO connected 60b1534b (in 10.0.0.3:36720)
+2026-12-18 06:41:08,963 peer WARNING peer 352f80c4 dead (timeout), released 0 blocks
+2026-12-18 06:41:16,101 peer INFO connected 352f80c4 (in 10.0.0.5:53234)

@@ -1,0 +1,10 @@
+2026-12-18 06:27:13,965 peer INFO leecher adb5043a listening on port 7001 (0/20 pieces)
+2026-12-18 06:27:15,000 peer INFO connected e07ca57d (in 10.0.0.3:43246)
+2026-12-18 06:27:15,016 peer INFO connected 942b1e07 (in 10.0.0.4:58612)
+2026-12-18 06:27:15,018 peer INFO connected ceb197f4 (in 10.0.0.2:54028)
+2026-12-18 06:27:15,217 peer INFO connected 7bc2fe8b (out 10.0.0.1:7001)
+2026-12-18 06:27:30,537 peer INFO download complete in 16.57 s, file SHA-256 OK; now seeding
+2026-12-18 06:27:35,259 peer WARNING peer 7bc2fe8b dead (reset), released 0 blocks
+2026-12-18 06:27:35,364 peer WARNING peer ceb197f4 dead (reset), released 0 blocks
+2026-12-18 06:27:35,463 peer WARNING tracker unreachable: [Errno 111] Connection refused
+2026-12-18 06:27:35,469 peer WARNING peer e07ca57d dead (reset), released 0 blocks

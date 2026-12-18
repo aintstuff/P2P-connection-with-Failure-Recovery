@@ -1,0 +1,84 @@
+2026-12-18 11:30:20,919 peer INFO leecher 26517cbd listening on port 7001 (0/20 pieces)
+2026-12-18 11:30:21,533 peer INFO connected ac3e860e (out 10.0.0.3:7001)
+2026-12-18 11:30:21,542 peer INFO connected e0bdb827 (out 10.0.0.4:7001)
+2026-12-18 11:30:21,545 peer INFO connected c289bf15 (out 10.0.0.2:7001)
+2026-12-18 11:30:21,547 peer INFO connected 2ea0e791 (out 10.0.0.1:7001)
+2026-12-18 11:30:34,627 peer WARNING peer e0bdb827 dead (reset), released 8 blocks
+2026-12-18 11:30:36,338 peer INFO connected e0bdb827 (out 10.0.0.4:7001)
+2026-12-18 11:30:42,391 peer WARNING peer e0bdb827 dead (timeout), released 0 blocks
+2026-12-18 11:30:48,151 peer WARNING peer ac3e860e dead (timeout), released 0 blocks
+2026-12-18 11:30:48,244 peer INFO connected e0bdb827 (out 10.0.0.4:7001)
+2026-12-18 11:30:50,577 peer INFO connected ac3e860e (in 10.0.0.3:50272)
+2026-12-18 11:30:52,864 peer WARNING peer ac3e860e dead (timeout), released 2 blocks
+2026-12-18 11:30:58,702 peer INFO connected ac3e860e (out 10.0.0.3:7001)
+2026-12-18 11:31:03,250 peer WARNING peer 2ea0e791 dead (timeout), released 8 blocks
+2026-12-18 11:31:05,487 peer WARNING peer e0bdb827 dead (timeout), released 8 blocks
+2026-12-18 11:31:06,121 peer INFO connected 2ea0e791 (out 10.0.0.1:7001)
+2026-12-18 11:31:06,549 peer WARNING peer c289bf15 dead (reset), released 4 blocks
+2026-12-18 11:31:11,545 peer WARNING peer 2ea0e791 dead (timeout), released 8 blocks
+2026-12-18 11:31:12,168 peer INFO connected c289bf15 (out 10.0.0.2:7001)
+2026-12-18 11:31:12,258 peer INFO connected e0bdb827 (in 10.0.0.4:60384)
+2026-12-18 11:31:17,374 peer INFO connected 2ea0e791 (out 10.0.0.1:7001)
+2026-12-18 11:31:29,074 peer WARNING peer 2ea0e791 dead (timeout), released 8 blocks
+2026-12-18 11:31:35,080 peer INFO connected 2ea0e791 (out 10.0.0.1:7001)
+2026-12-18 11:31:42,071 peer WARNING peer e0bdb827 dead (timeout), released 0 blocks
+2026-12-18 11:31:46,846 peer INFO connected e0bdb827 (in 10.0.0.4:55390)
+2026-12-18 11:31:49,082 peer WARNING peer e0bdb827 dead (reset), released 0 blocks
+2026-12-18 11:31:49,691 peer WARNING peer ac3e860e dead (timeout), released 8 blocks
+2026-12-18 11:31:50,696 peer INFO connected e0bdb827 (out 10.0.0.4:7001)
+2026-12-18 11:31:53,427 peer WARNING peer 2ea0e791 dead (timeout), released 8 blocks
+2026-12-18 11:31:54,041 peer INFO connected ac3e860e (out 10.0.0.3:7001)
+2026-12-18 11:31:55,580 peer WARNING peer e0bdb827 dead (reset), released 0 blocks
+2026-12-18 11:31:56,196 peer INFO connected 2ea0e791 (out 10.0.0.1:7001)
+2026-12-18 11:32:00,179 peer INFO connected e0bdb827 (in 10.0.0.4:37956)
+2026-12-18 11:32:14,144 peer WARNING peer e0bdb827 dead (reset), released 8 blocks
+2026-12-18 11:32:19,764 peer INFO connected e0bdb827 (in 10.0.0.4:39716)
+2026-12-18 11:32:19,976 peer INFO connected e0bdb827 (out 10.0.0.4:7001)
+2026-12-18 11:32:26,222 peer WARNING peer ac3e860e dead (reset), released 8 blocks
+2026-12-18 11:32:32,106 peer INFO connected ac3e860e (in 10.0.0.3:52926)
+2026-12-18 11:32:33,207 peer WARNING peer 2ea0e791 dead (timeout), released 8 blocks
+2026-12-18 11:32:44,176 peer WARNING peer c289bf15 dead (timeout), released 3 blocks
+2026-12-18 11:32:44,237 peer INFO connected 2ea0e791 (out 10.0.0.1:7001)
+2026-12-18 11:32:46,408 peer WARNING peer ac3e860e dead (timeout), released 7 blocks
+2026-12-18 11:32:47,036 peer INFO connected c289bf15 (out 10.0.0.2:7001)
+2026-12-18 11:32:47,349 peer WARNING peer e0bdb827 dead (timeout), released 8 blocks
+2026-12-18 11:32:49,035 peer INFO connected ac3e860e (out 10.0.0.3:7001)
+2026-12-18 11:32:49,040 peer INFO connected e0bdb827 (out 10.0.0.4:7001)
+2026-12-18 11:32:58,729 peer WARNING peer e0bdb827 dead (reset), released 0 blocks
+2026-12-18 11:33:00,623 peer WARNING peer c289bf15 dead (reset), released 0 blocks
+2026-12-18 11:33:01,239 peer INFO connected e0bdb827 (out 10.0.0.4:7001)
+2026-12-18 11:33:05,616 peer INFO connected c289bf15 (in 10.0.0.2:42600)
+2026-12-18 11:33:12,161 peer WARNING peer ac3e860e dead (timeout), released 0 blocks
+2026-12-18 11:33:15,702 peer INFO connected ac3e860e (in 10.0.0.3:40000)
+2026-12-18 11:33:24,502 peer WARNING peer e0bdb827 dead (timeout), released 1 blocks
+2026-12-18 11:33:25,477 peer WARNING peer ac3e860e dead (reset), released 8 blocks
+2026-12-18 11:33:25,716 peer WARNING peer 2ea0e791 dead (timeout), released 8 blocks
+2026-12-18 11:33:26,125 peer INFO connected e0bdb827 (in 10.0.0.4:41512)
+2026-12-18 11:33:26,328 peer WARNING peer e0bdb827 dead (reset), released 0 blocks
+2026-12-18 11:33:26,530 peer INFO connected e0bdb827 (out 10.0.0.4:7001)
+2026-12-18 11:33:28,284 peer INFO connected 2ea0e791 (out 10.0.0.1:7001)
+2026-12-18 11:33:28,287 peer INFO connected ac3e860e (out 10.0.0.3:7001)
+2026-12-18 11:33:35,088 peer WARNING tracker unreachable: timed out
+2026-12-18 11:33:35,908 peer WARNING peer ac3e860e dead (reset), released 8 blocks
+2026-12-18 11:33:38,163 peer INFO connected ac3e860e (in 10.0.0.3:42212)
+2026-12-18 11:33:41,168 peer WARNING peer 2ea0e791 dead (timeout), released 8 blocks
+2026-12-18 11:33:42,740 peer INFO connected 2ea0e791 (out 10.0.0.1:7001)
+2026-12-18 11:33:45,446 peer WARNING peer e0bdb827 dead (timeout), released 6 blocks
+2026-12-18 11:33:45,865 peer WARNING peer c289bf15 dead (reset), released 4 blocks
+2026-12-18 11:33:47,069 peer INFO connected e0bdb827 (out 10.0.0.4:7001)
+2026-12-18 11:33:47,286 peer INFO connected c289bf15 (in 10.0.0.2:37912)
+2026-12-18 11:33:54,359 peer WARNING peer ac3e860e dead (timeout), released 1 blocks
+2026-12-18 11:33:56,388 peer WARNING peer c289bf15 dead (timeout), released 1 blocks
+2026-12-18 11:33:57,019 peer INFO connected ac3e860e (out 10.0.0.3:7001)
+2026-12-18 11:34:00,222 peer INFO connected c289bf15 (in 10.0.0.2:49940)
+2026-12-18 11:34:00,629 peer WARNING peer e0bdb827 dead (reset), released 0 blocks
+2026-12-18 11:34:03,333 peer INFO connected e0bdb827 (in 10.0.0.4:49004)
+2026-12-18 11:34:05,058 peer WARNING peer 2ea0e791 dead (timeout), released 8 blocks
+2026-12-18 11:34:11,284 peer INFO connected 2ea0e791 (out 10.0.0.1:7001)
+2026-12-18 11:34:12,630 peer WARNING peer e0bdb827 dead (timeout), released 0 blocks
+2026-12-18 11:34:18,314 peer INFO download complete in 237.40 s, file SHA-256 OK; now seeding
+2026-12-18 11:34:18,359 peer WARNING peer ac3e860e dead (reset), released 0 blocks
+2026-12-18 11:34:18,457 peer INFO connected e0bdb827 (out 10.0.0.4:7001)
+2026-12-18 11:34:20,369 peer INFO connected ac3e860e (in 10.0.0.3:35218)
+2026-12-18 11:34:25,079 peer WARNING peer 2ea0e791 dead (timeout), released 0 blocks
+2026-12-18 11:34:25,761 peer WARNING peer c289bf15 dead (reset), released 0 blocks

@@ -1,0 +1,49 @@
+{
+ "exp": "E0",
+ "variant": "n5",
+ "run": 1,
+ "backend": "mininet",
+ "scenario": {
+  "exp": "E0",
+  "variant": "n5",
+  "seeders": 1,
+  "corrupt_seeders": 0,
+  "leechers": 0,
+  "http_clients": 5,
+  "policy": "rarest",
+  "corrupt_rate": 0.1,
+  "link": {},
+  "failure": null,
+  "allow_incomplete": false,
+  "mininet_only": false,
+  "pcap": false,
+  "size_mb": null,
+  "runs": null
+ },
+ "roles": {
+  "h1": "http_server",
+  "h2": "http_client",
+  "h3": "http_client",
+  "h4": "http_client",
+  "h5": "http_client",
+  "h6": "http_client"
+ },
+ "victim": null,
+ "size_mb": 50,
+ "upload_limit": 1250000,
+ "link_bw": 100,
+ "status": "complete",
+ "retransmissions": 2,
+ "file_len": 52428800,
+ "num_pieces": 100,
+ "piece_length": 524288,
+ "ips": {
+  "h1": "10.0.0.1",
+  "h2": "10.0.0.2",
+  "h3": "10.0.0.3",
+  "h4": "10.0.0.4",
+  "h5": "10.0.0.5",
+  "h6": "10.0.0.6"
+ },
+ "duration": 213.582
+}

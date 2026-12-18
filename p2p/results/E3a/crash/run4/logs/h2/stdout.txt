@@ -1,0 +1,5 @@
+2026-12-18 05:50:27,559 peer INFO leecher 1e02b7f5 listening on port 7001 (0/100 pieces)
+2026-12-18 05:50:27,569 peer INFO connected f8c631a4 (out 10.0.0.1:7001)
+2026-12-18 05:50:27,577 peer INFO connected 3a40583e (in 10.0.0.3:44502)
+2026-12-18 05:50:27,584 peer INFO connected 75ebcfe0 (in 10.0.0.5:59924)
+2026-12-18 05:50:27,592 peer INFO connected 81af3835 (in 10.0.0.4:40254)

@@ -1,0 +1,2 @@
+2026-12-18 05:55:47,993 tracker INFO listening on 0.0.0.0:9000
+2026-12-18 05:56:24,046 tracker INFO expired peer 978f3d82 from 953d9b4d

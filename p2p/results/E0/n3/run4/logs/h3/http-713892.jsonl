@@ -1,0 +1,3 @@
+{"t":0.0001,"wall":1797569565.8372,"node":"http-713892","event":"start","role":"http_client","url":"http://10.0.0.1:8000/file_50MB.bin"}
+{"t":129.2479,"wall":1797569695.085,"node":"http-713892","event":"bytes","sent_payload":0,"sent_total":0,"recv_payload":52428800,"recv_total":52428800}
+{"t":129.248,"wall":1797569695.0851,"node":"http-713892","event":"complete","elapsed":129.2472,"file_hash_ok":true,"bytes":52428800}

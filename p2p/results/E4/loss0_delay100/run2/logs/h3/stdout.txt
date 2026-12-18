@@ -1,0 +1,7 @@
+2026-12-18 06:27:13,973 peer INFO leecher e07ca57d listening on port 7001 (0/20 pieces)
+2026-12-18 06:27:15,015 peer INFO connected ceb197f4 (in 10.0.0.2:55828)
+2026-12-18 06:27:15,207 peer INFO connected 7bc2fe8b (out 10.0.0.1:7001)
+2026-12-18 06:27:15,209 peer INFO connected adb5043a (out 10.0.0.5:7001)
+2026-12-18 06:27:15,210 peer INFO connected 942b1e07 (out 10.0.0.4:7001)
+2026-12-18 06:27:30,259 peer INFO download complete in 16.29 s, file SHA-256 OK; now seeding
+2026-12-18 06:27:35,260 peer WARNING peer 7bc2fe8b dead (reset), released 0 blocks

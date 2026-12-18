@@ -1,0 +1,10 @@
+2026-12-18 06:17:09,054 peer INFO leecher 4559ddec listening on port 7001 (0/100 pieces)
+2026-12-18 06:17:09,073 peer INFO connected f5fd8150 (out 10.0.0.1:7001)
+2026-12-18 06:17:09,078 peer INFO connected 096487ba (out 10.0.0.3:7001)
+2026-12-18 06:17:09,089 peer INFO connected 1bf9bf46 (in 10.0.0.5:57496)
+2026-12-18 06:17:09,116 peer INFO connected 3f32e835 (in 10.0.0.2:56120)
+2026-12-18 06:17:53,715 peer WARNING peer f5fd8150 dead (reset), released 8 blocks
+2026-12-18 06:18:33,937 peer WARNING peer 096487ba dead (reset), released 0 blocks
+2026-12-18 06:18:33,944 peer WARNING peer 1bf9bf46 dead (timeout), released 0 blocks
+2026-12-18 06:18:33,953 peer WARNING peer 3f32e835 dead (timeout), released 0 blocks
+2026-12-18 06:18:33,962 peer WARNING tracker unreachable: Expecting value: line 1 column 1 (char 0)

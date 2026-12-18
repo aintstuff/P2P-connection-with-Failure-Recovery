@@ -1,0 +1,3 @@
+2026-12-18 05:23:14,680 peer INFO seeder f3bcc639 listening on port 7001 (100/100 pieces)
+2026-12-18 05:23:14,907 peer INFO connected f31b8e8c (in 10.0.0.5:35224)
+2026-12-18 05:23:29,714 peer WARNING tracker unreachable: [Errno 111] Connection refused

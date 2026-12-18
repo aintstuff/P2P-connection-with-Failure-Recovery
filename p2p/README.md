@@ -2,6 +2,22 @@
 
 BitTorrent-style swarm in pure Python 3.11+ (standard library only). Protocol and design: see [SPEC.md](SPEC.md), the single source of truth.
 
+## Prerequisites and installation
+
+| For | Needs |
+|---|---|
+| Running peers and tracker | Python 3.11 or newer, any OS. Standard library only: nothing to install. |
+| Figures (`bench/analyze.py`) | `pip install -r requirements.txt` (matplotlib) or `sudo apt install python3-matplotlib` |
+| Experiments and the demo | Linux (we used Ubuntu 26.04 in VirtualBox, 4 vCPU, 4 GB RAM) with Mininet and netem: `sudo apt install mininet openvswitch-switch tcpdump` then `sudo modprobe sch_netem` |
+| Reading the capture | Wireshark or `tshark` |
+
+```bash
+git clone <this repo> && cd P2P-connection-with-Failure-Recovery/p2p
+python3 -m unittest discover -s tests -t .      # 50 tests, about 15 s
+```
+
+Configuration is by command-line flags only (below); protocol constants are in `common/constants.py`.
+
 ## Quick start (localhost)
 
 Run every command from this `p2p/` directory.
@@ -25,6 +41,8 @@ Optional on `seed` and `leech`:
 | `--corrupt-rate` | 0 | test hook: fraction of sent blocks with a flipped byte |
 | `--log-dir` | ./logs | JSONL event log `<peer_id[:8]>.jsonl` (SPEC 6) |
 | `--linger` | none | exit this many seconds after completing (default: seed until Ctrl+C) |
+
+Swarm counts from the tracker (`scrape`, SPEC 3.2): `python tracker.py --scrape video.bin.meta --every 1`.
 
 A leecher that finishes keeps seeding. Restarting a leecher with the same `--out` resumes: pieces already on disk are verified and kept.
 
@@ -60,6 +78,21 @@ Useful flags: `--runs 1 --size-mb 10` for a quick pass, `--variant crash` to pic
 
 Manual demo network: `sudo python3 bench/topo.py --hosts 5` opens the Mininet CLI. `sudo python3 bench/netem.py set <dev> --delay 50ms --loss 1` shapes any interface.
 
+## Demo
+
+[demo/DEMO_SCRIPT.md](demo/DEMO_SCRIPT.md) is the step-by-step live demo (and backup video script): five peers in Mininet, a `kill -9` crash, a `kill -STOP` freeze, and a hash check of every download. `python3 demo/progress.py /tmp/demo_logs` shows each peer's progress live.
+
+## Results and evidence
+
+[results/](results/) holds the measurements behind the report (136 runs, Mininet, 5 runs per scenario):
+
+- `summary.md` and `runs.csv`: every table, mean and standard deviation, one row per run
+- `figs/`: the graphs (`python3 bench/analyze.py` redraws them)
+- `<exp>/<variant>/run<k>/`: `run.json`, the runner's events and each peer's JSONL log
+- `WS/capture/run1/capture_h2.pcap`: Wireshark capture of a 3-peer transfer (filter `tcp.port == 7001` or `tcp.port == 9000`)
+
+The 50 MB test files are not committed; the runner regenerates them.
+
 ## Failure handling, in short
 
 | Failure | Detected by | Time |
@@ -77,3 +110,9 @@ When a peer dies, every block it held is released and re-requested from other pe
 - Redialling a peer that dropped us backs off from 1 s up to 30 s. Immediate re-announces are limited to one per second.
 - An incoming connection gets our handshake only after its own handshake checks out, so banned peers are dropped silently.
 - No choking and no end-game mode (both optional in the spec).
+- One central tracker; fixed timeouts (not RTT-adaptive); no encryption or NAT traversal.
+- Experiments share one VM's CPUs. If the host pauses the VM (laptop power saving), every process stalls at once and that run is slower; keep the host awake and plugged in.
+
+## External components
+
+All protocol, tracker, peer, recovery and benchmark code was written by the group. External: the Python standard library, matplotlib (figures only), and Mininet, Open vSwitch, `tc netem` and tcpdump for the test environment. Design ideas follow the BitTorrent specification (BEP 3); see the report's references.

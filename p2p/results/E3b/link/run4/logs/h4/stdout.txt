@@ -1,0 +1,10 @@
+2026-12-18 05:59:28,363 peer INFO leecher 63fd3122 listening on port 7001 (0/100 pieces)
+2026-12-18 05:59:28,376 peer INFO connected 56474376 (out 10.0.0.2:7001)
+2026-12-18 05:59:28,381 peer INFO connected a79ff760 (out 10.0.0.1:7001)
+2026-12-18 05:59:28,390 peer INFO connected f962b61c (in 10.0.0.5:37970)
+2026-12-18 05:59:28,419 peer INFO connected e3cad12d (in 10.0.0.3:56154)
+2026-12-18 05:59:51,994 peer WARNING peer 56474376 dead (timeout), released 8 blocks
+2026-12-18 06:00:15,677 peer INFO download complete in 47.32 s, file SHA-256 OK; now seeding
+2026-12-18 06:00:19,852 peer WARNING peer a79ff760 dead (reset), released 0 blocks
+2026-12-18 06:00:19,853 peer WARNING tracker unreachable: [Errno 111] Connection refused
+2026-12-18 06:00:20,070 peer WARNING peer e3cad12d dead (reset), released 0 blocks

@@ -1,0 +1,9 @@
+2026-12-18 06:30:10,236 peer INFO leecher f3b8e290 listening on port 7001 (0/20 pieces)
+2026-12-18 06:30:10,770 peer INFO connected 5b949c3d (in 10.0.0.3:60832)
+2026-12-18 06:30:10,783 peer INFO connected fc116a0d (in 10.0.0.5:56144)
+2026-12-18 06:30:10,788 peer INFO connected 385534a7 (in 10.0.0.4:52690)
+2026-12-18 06:30:10,859 peer INFO connected 4a884abc (out 10.0.0.1:7001)
+2026-12-18 06:30:12,520 peer WARNING peer fc116a0d dead (reset), released 0 blocks
+2026-12-18 06:30:18,209 peer INFO connected fc116a0d (in 10.0.0.5:53886)
+2026-12-18 06:30:18,513 peer INFO connected fc116a0d (out 10.0.0.5:7001)
+2026-12-18 06:30:50,731 peer INFO download complete in 40.50 s, file SHA-256 OK; now seeding

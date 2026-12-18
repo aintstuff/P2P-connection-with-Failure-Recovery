@@ -1,0 +1,95 @@
+2026-12-18 06:52:37,382 peer INFO leecher 3ec3c9d4 listening on port 7001 (0/20 pieces)
+2026-12-18 06:52:38,009 peer INFO connected 93604ad1 (out 10.0.0.1:7001)
+2026-12-18 06:52:38,014 peer INFO connected 997ac325 (out 10.0.0.2:7001)
+2026-12-18 06:52:38,078 peer INFO connected bfc37251 (in 10.0.0.5:55726)
+2026-12-18 06:52:39,215 peer INFO connected 7c1b7f57 (out 10.0.0.3:7001)
+2026-12-18 06:52:42,262 peer WARNING peer 997ac325 dead (reset), released 0 blocks
+2026-12-18 06:52:43,000 peer WARNING peer 7c1b7f57 dead (reset), released 0 blocks
+2026-12-18 06:52:44,014 peer INFO connected 997ac325 (out 10.0.0.2:7001)
+2026-12-18 06:52:45,535 peer INFO connected 7c1b7f57 (in 10.0.0.3:51792)
+2026-12-18 06:52:47,820 peer WARNING peer 997ac325 dead (reset), released 0 blocks
+2026-12-18 06:52:49,238 peer INFO connected 997ac325 (in 10.0.0.2:60134)
+2026-12-18 06:52:59,539 peer WARNING peer 7c1b7f57 dead (timeout), released 8 blocks
+2026-12-18 06:53:05,377 peer INFO connected 7c1b7f57 (in 10.0.0.3:37764)
+2026-12-18 06:53:08,466 peer WARNING peer 93604ad1 dead (timeout), released 8 blocks
+2026-12-18 06:53:14,305 peer INFO connected 93604ad1 (out 10.0.0.1:7001)
+2026-12-18 06:53:22,725 peer WARNING peer 93604ad1 dead (timeout), released 8 blocks
+2026-12-18 06:53:28,098 peer WARNING peer 7c1b7f57 dead (reset), released 0 blocks
+2026-12-18 06:53:28,853 peer INFO connected 93604ad1 (out 10.0.0.1:7001)
+2026-12-18 06:53:33,726 peer INFO connected 7c1b7f57 (in 10.0.0.3:54698)
+2026-12-18 06:53:37,946 peer WARNING peer 93604ad1 dead (timeout), released 8 blocks
+2026-12-18 06:53:43,810 peer WARNING peer 997ac325 dead (timeout), released 8 blocks
+2026-12-18 06:53:44,742 peer INFO connected 93604ad1 (out 10.0.0.1:7001)
+2026-12-18 06:53:47,965 peer INFO connected 997ac325 (in 10.0.0.2:44760)
+2026-12-18 06:53:49,126 peer WARNING peer 7c1b7f57 dead (reset), released 0 blocks
+2026-12-18 06:53:50,664 peer INFO connected 7c1b7f57 (out 10.0.0.3:7001)
+2026-12-18 06:53:52,640 peer WARNING peer 997ac325 dead (timeout), released 5 blocks
+2026-12-18 06:53:54,965 peer INFO connected 997ac325 (in 10.0.0.2:44770)
+2026-12-18 06:53:55,310 peer WARNING peer 7c1b7f57 dead (timeout), released 8 blocks
+2026-12-18 06:54:01,157 peer INFO connected 7c1b7f57 (in 10.0.0.3:54206)
+2026-12-18 06:54:01,286 peer WARNING peer 93604ad1 dead (timeout), released 8 blocks
+2026-12-18 06:54:05,550 peer WARNING peer 997ac325 dead (reset), released 8 blocks
+2026-12-18 06:54:06,166 peer INFO connected 93604ad1 (out 10.0.0.1:7001)
+2026-12-18 06:54:06,885 peer WARNING peer bfc37251 dead (reset), released 8 blocks
+2026-12-18 06:54:08,754 peer INFO connected 997ac325 (out 10.0.0.2:7001)
+2026-12-18 06:54:09,730 peer INFO connected bfc37251 (in 10.0.0.5:33064)
+2026-12-18 06:54:13,070 peer WARNING peer bfc37251 dead (timeout), released 0 blocks
+2026-12-18 06:54:17,616 peer INFO connected bfc37251 (in 10.0.0.5:33584)
+2026-12-18 06:54:30,908 peer WARNING peer 93604ad1 dead (timeout), released 8 blocks
+2026-12-18 06:54:35,851 peer WARNING peer bfc37251 dead (reset), released 0 blocks
+2026-12-18 06:54:36,613 peer INFO connected 93604ad1 (out 10.0.0.1:7001)
+2026-12-18 06:54:37,315 peer WARNING peer 7c1b7f57 dead (timeout), released 8 blocks
+2026-12-18 06:54:37,348 peer INFO connected bfc37251 (in 10.0.0.5:47810)
+2026-12-18 06:54:40,181 peer INFO connected 7c1b7f57 (in 10.0.0.3:52544)
+2026-12-18 06:54:43,499 peer WARNING peer 997ac325 dead (reset), released 8 blocks
+2026-12-18 06:54:45,052 peer INFO connected 997ac325 (in 10.0.0.2:49058)
+2026-12-18 06:54:55,194 peer WARNING peer 7c1b7f57 dead (timeout), released 7 blocks
+2026-12-18 06:54:56,885 peer INFO connected 7c1b7f57 (in 10.0.0.3:60622)
+2026-12-18 06:55:00,917 peer WARNING peer 997ac325 dead (reset), released 5 blocks
+2026-12-18 06:55:07,416 peer INFO connected 997ac325 (in 10.0.0.2:57104)
+2026-12-18 06:55:12,319 peer WARNING peer 93604ad1 dead (timeout), released 8 blocks
+2026-12-18 06:55:12,725 peer WARNING peer bfc37251 dead (reset), released 0 blocks
+2026-12-18 06:55:13,130 peer WARNING peer 997ac325 dead (reset), released 1 blocks
+2026-12-18 06:55:14,461 peer INFO connected bfc37251 (out 10.0.0.5:7001)
+2026-12-18 06:55:14,462 peer INFO connected 93604ad1 (out 10.0.0.1:7001)
+2026-12-18 06:55:17,634 peer WARNING peer 7c1b7f57 dead (timeout), released 0 blocks
+2026-12-18 06:55:18,760 peer INFO connected 997ac325 (in 10.0.0.2:42160)
+2026-12-18 06:55:21,324 peer WARNING peer bfc37251 dead (reset), released 0 blocks
+2026-12-18 06:55:21,936 peer INFO connected 7c1b7f57 (out 10.0.0.3:7001)
+2026-12-18 06:55:24,580 peer INFO connected bfc37251 (in 10.0.0.5:55728)
+2026-12-18 06:55:24,645 peer WARNING peer 7c1b7f57 dead (reset), released 8 blocks
+2026-12-18 06:55:30,241 peer INFO connected 7c1b7f57 (in 10.0.0.3:39206)
+2026-12-18 06:55:30,290 peer WARNING peer 93604ad1 dead (timeout), released 8 blocks
+2026-12-18 06:55:30,471 peer WARNING peer 7c1b7f57 dead (reset), released 8 blocks
+2026-12-18 06:55:30,728 peer INFO connected 7c1b7f57 (out 10.0.0.3:7001)
+2026-12-18 06:55:37,672 peer INFO connected 93604ad1 (out 10.0.0.1:7001)
+2026-12-18 06:55:44,607 peer WARNING peer bfc37251 dead (timeout), released 8 blocks
+2026-12-18 06:55:48,670 peer WARNING peer 93604ad1 dead (timeout), released 8 blocks
+2026-12-18 06:55:49,303 peer INFO connected bfc37251 (out 10.0.0.5:7001)
+2026-12-18 06:55:54,505 peer INFO connected 93604ad1 (out 10.0.0.1:7001)
+2026-12-18 06:55:54,651 peer WARNING peer bfc37251 dead (timeout), released 8 blocks
+2026-12-18 06:55:57,760 peer WARNING peer 997ac325 dead (reset), released 0 blocks
+2026-12-18 06:56:00,489 peer INFO connected bfc37251 (in 10.0.0.5:36784)
+2026-12-18 06:56:03,846 peer INFO connected 997ac325 (out 10.0.0.2:7001)
+2026-12-18 06:56:06,248 peer WARNING peer 7c1b7f57 dead (reset), released 1 blocks
+2026-12-18 06:56:11,507 peer WARNING peer 997ac325 dead (reset), released 0 blocks
+2026-12-18 06:56:13,434 peer INFO connected 997ac325 (in 10.0.0.2:53020)
+2026-12-18 06:56:13,491 peer INFO connected 7c1b7f57 (out 10.0.0.3:7001)
+2026-12-18 06:56:13,636 peer WARNING peer 997ac325 dead (reset), released 0 blocks
+2026-12-18 06:56:14,104 peer INFO connected 997ac325 (out 10.0.0.2:7001)
+2026-12-18 06:56:19,536 peer WARNING peer 997ac325 dead (reset), released 0 blocks
+2026-12-18 06:56:24,203 peer INFO connected 997ac325 (in 10.0.0.2:40068)
+2026-12-18 06:56:32,819 peer WARNING peer 93604ad1 dead (timeout), released 8 blocks
+2026-12-18 06:56:35,203 peer WARNING peer bfc37251 dead (reset), released 0 blocks
+2026-12-18 06:56:40,336 peer INFO connected bfc37251 (in 10.0.0.5:57704)
+2026-12-18 06:56:42,426 peer WARNING tracker unreachable: timed out
+2026-12-18 06:56:44,305 peer INFO connected 93604ad1 (out 10.0.0.1:7001)
+2026-12-18 06:57:01,033 peer WARNING peer 93604ad1 dead (timeout), released 8 blocks
+2026-12-18 06:57:02,704 peer INFO connected 93604ad1 (out 10.0.0.1:7001)
+2026-12-18 06:57:13,989 peer WARNING peer 7c1b7f57 dead (reset), released 0 blocks
+2026-12-18 06:57:13,995 peer INFO download complete in 276.61 s, file SHA-256 OK; now seeding
+2026-12-18 06:57:19,716 peer INFO connected 7c1b7f57 (in 10.0.0.3:34420)
+2026-12-18 06:57:21,945 peer WARNING peer 7c1b7f57 dead (reset), released 0 blocks
+2026-12-18 06:57:28,825 peer WARNING peer 93604ad1 dead (reset), released 0 blocks
+2026-12-18 06:57:28,937 peer WARNING tracker unreachable: [Errno 111] Connection refused
+2026-12-18 06:57:28,938 peer WARNING peer 997ac325 dead (reset), released 0 blocks

@@ -1,0 +1,5 @@
+2026-12-18 06:29:08,014 peer INFO seeder 08885892 listening on port 7001 (20/20 pieces)
+2026-12-18 06:29:08,287 peer INFO connected a9c31ba5 (in 10.0.0.5:42872)
+2026-12-18 06:29:08,291 peer INFO connected 0a67d61b (in 10.0.0.4:43008)
+2026-12-18 06:29:08,321 peer INFO connected f091a66e (in 10.0.0.2:51676)
+2026-12-18 06:29:08,324 peer INFO connected 2a4c162f (in 10.0.0.3:35506)

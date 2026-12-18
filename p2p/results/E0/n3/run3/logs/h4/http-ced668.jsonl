@@ -1,0 +1,3 @@
+{"t":0.0002,"wall":1797569431.4376,"node":"http-ced668","event":"start","role":"http_client","url":"http://10.0.0.1:8000/file_50MB.bin"}
+{"t":128.2167,"wall":1797569559.6541,"node":"http-ced668","event":"bytes","sent_payload":0,"sent_total":0,"recv_payload":52428800,"recv_total":52428800}
+{"t":128.2168,"wall":1797569559.6542,"node":"http-ced668","event":"complete","elapsed":128.216,"file_hash_ok":true,"bytes":52428800}

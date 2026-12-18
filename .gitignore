@@ -2,6 +2,8 @@ __pycache__/
 *.pyc
 p2p/logs/
 p2p/downloads/
-p2p/results/
+p2p/results/data/
+p2p/results/*/*/run*/dl/
+p2p/results/.wtest
 *.meta
 *.bin

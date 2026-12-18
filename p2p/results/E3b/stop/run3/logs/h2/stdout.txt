@@ -1,0 +1,18 @@
+2026-12-18 05:54:00,790 peer INFO leecher b6c27978 listening on port 7001 (0/100 pieces)
+2026-12-18 05:54:00,810 peer INFO connected fb3f629b (out 10.0.0.4:7001)
+2026-12-18 05:54:00,814 peer INFO connected 65146e87 (out 10.0.0.5:7001)
+2026-12-18 05:54:00,815 peer INFO connected 9a3acb64 (out 10.0.0.3:7001)
+2026-12-18 05:54:00,817 peer INFO connected 364a3f8f (out 10.0.0.1:7001)
+2026-12-18 05:54:46,808 peer WARNING peer fb3f629b dead (reset), released 8 blocks
+2026-12-18 05:54:46,809 peer INFO connected 65146e87 (in 10.0.0.5:36356)
+2026-12-18 05:54:46,813 peer WARNING peer 65146e87 dead (reset), released 0 blocks
+2026-12-18 05:54:46,816 peer WARNING peer 364a3f8f dead (reset), released 8 blocks
+2026-12-18 05:54:46,817 peer WARNING peer 9a3acb64 dead (reset), released 1 blocks
+2026-12-18 05:54:46,818 peer INFO connected 9a3acb64 (in 10.0.0.3:47174)
+2026-12-18 05:54:46,819 peer WARNING peer 9a3acb64 dead (reset), released 0 blocks
+2026-12-18 05:54:48,811 peer INFO connected 9a3acb64 (out 10.0.0.3:7001)
+2026-12-18 05:54:48,814 peer INFO connected fb3f629b (out 10.0.0.4:7001)
+2026-12-18 05:54:48,816 peer INFO connected 364a3f8f (out 10.0.0.1:7001)
+2026-12-18 05:54:48,818 peer INFO connected 65146e87 (out 10.0.0.5:7001)
+2026-12-18 05:54:50,910 peer WARNING peer 364a3f8f dead (reset), released 8 blocks
+2026-12-18 05:54:50,913 peer WARNING tracker unreachable: [Errno 111] Connection refused

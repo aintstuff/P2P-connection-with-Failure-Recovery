@@ -1,0 +1,6 @@
+2026-12-18 06:27:38,388 peer INFO leecher fb89dcec listening on port 7001 (0/20 pieces)
+2026-12-18 06:27:39,445 peer INFO connected 3f4d3609 (in 10.0.0.3:42124)
+2026-12-18 06:27:39,637 peer INFO connected 71697e3c (out 10.0.0.4:7001)
+2026-12-18 06:27:39,643 peer INFO connected 3e5ad701 (out 10.0.0.1:7001)
+2026-12-18 06:27:39,644 peer INFO connected 3e05ee24 (out 10.0.0.5:7001)
+2026-12-18 06:27:52,615 peer INFO download complete in 14.23 s, file SHA-256 OK; now seeding

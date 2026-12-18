@@ -1,0 +1,7 @@
+2026-12-18 05:54:53,569 peer INFO seeder 241bd6c3 listening on port 7001 (100/100 pieces)
+2026-12-18 05:54:53,754 peer INFO connected e8cf97ba (in 10.0.0.2:39540)
+2026-12-18 05:54:53,766 peer INFO connected df3876f3 (in 10.0.0.4:60580)
+2026-12-18 05:54:53,790 peer INFO connected 9aaafaff (in 10.0.0.3:39912)
+2026-12-18 05:54:53,792 peer INFO connected f78bec8a (in 10.0.0.5:56578)
+2026-12-18 05:55:19,159 peer WARNING peer e8cf97ba dead (timeout), released 0 blocks
+2026-12-18 05:55:43,545 peer INFO connected e8cf97ba (in 10.0.0.2:48946)

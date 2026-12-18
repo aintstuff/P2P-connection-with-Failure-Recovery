@@ -1,0 +1,3 @@
+{"t":0.0001,"wall":1797569296.9314,"node":"http-c7515c","event":"start","role":"http_client","url":"http://10.0.0.1:8000/file_50MB.bin"}
+{"t":127.985,"wall":1797569424.9163,"node":"http-c7515c","event":"bytes","sent_payload":0,"sent_total":0,"recv_payload":52428800,"recv_total":52428800}
+{"t":127.9852,"wall":1797569424.9164,"node":"http-c7515c","event":"complete","elapsed":127.9843,"file_hash_ok":true,"bytes":52428800}

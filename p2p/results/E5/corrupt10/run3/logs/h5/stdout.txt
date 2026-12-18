@@ -1,0 +1,15 @@
+2026-12-18 06:08:11,410 peer INFO leecher 4c283f29 listening on port 7001 (0/100 pieces)
+2026-12-18 06:08:11,429 peer INFO connected 44fea985 (out 10.0.0.2:7001)
+2026-12-18 06:08:11,439 peer INFO connected 18e262d0 (out 10.0.0.1:7001)
+2026-12-18 06:08:11,442 peer INFO connected ec808d93 (in 10.0.0.4:41444)
+2026-12-18 06:08:11,454 peer INFO connected 60d3a24f (out 10.0.0.3:7001)
+2026-12-18 06:08:12,944 peer WARNING piece 45 failed SHA-256 (from 44fea985)
+2026-12-18 06:08:14,306 peer WARNING piece 62 failed SHA-256 (from 44fea985)
+2026-12-18 06:08:15,251 peer WARNING piece 70 failed SHA-256 (from 44fea985)
+2026-12-18 06:08:15,251 peer WARNING banning 44fea985 after 3 hash failures
+2026-12-18 06:08:15,252 peer WARNING peer 44fea985 dead (hash_fail), released 8 blocks
+2026-12-18 06:08:56,254 peer INFO download complete in 44.84 s, file SHA-256 OK; now seeding
+2026-12-18 06:09:00,564 peer WARNING peer 18e262d0 dead (reset), released 0 blocks
+2026-12-18 06:09:00,565 peer WARNING tracker unreachable: [Errno 111] Connection refused
+2026-12-18 06:09:00,776 peer WARNING peer 60d3a24f dead (reset), released 0 blocks
+2026-12-18 06:09:00,891 peer WARNING peer ec808d93 dead (reset), released 0 blocks

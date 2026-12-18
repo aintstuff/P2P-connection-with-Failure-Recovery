@@ -1,0 +1,9 @@
+2026-12-18 06:37:29,162 peer INFO seeder a960df5e listening on port 7001 (20/20 pieces)
+2026-12-18 06:37:30,423 peer INFO connected 5aa1c2ea (in 10.0.0.3:39382)
+2026-12-18 06:37:30,434 peer INFO connected 377dfecd (in 10.0.0.4:55072)
+2026-12-18 06:37:30,450 peer INFO connected d7806b4e (in 10.0.0.2:54558)
+2026-12-18 06:37:30,486 peer INFO connected a80bbaf4 (in 10.0.0.5:43128)
+2026-12-18 06:37:42,400 peer WARNING peer d7806b4e dead (timeout), released 0 blocks
+2026-12-18 06:37:49,482 peer INFO connected d7806b4e (in 10.0.0.2:49414)
+2026-12-18 06:38:41,864 peer WARNING peer 377dfecd dead (timeout), released 0 blocks
+2026-12-18 06:38:43,622 peer WARNING peer a80bbaf4 dead (reset), released 0 blocks

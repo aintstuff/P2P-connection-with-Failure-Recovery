@@ -1,6 +1,7 @@
 """Tracker (SPEC section 3): JSON over TCP, one request per connection.
 
     python tracker.py --port 9000
+    python tracker.py --scrape video.bin.meta --every 1    # swarm counts (seeders/leechers)
 """
 
 import argparse
@@ -182,12 +183,42 @@ def tracker_request(addr, req: dict, timeout: float = 2.0) -> dict:
     return resp
 
 
+def scrape_loop(meta_path, every=None):
+    """Client side of `scrape` (SPEC 3.2): print the swarm's seeders and leechers,
+    once or every `every` seconds until Ctrl+C."""
+    from common import manifest
+    m = manifest.load(meta_path)
+    req = {"type": "scrape", "info_hash": m.info_hash}
+    try:
+        while True:
+            try:
+                r = tracker_request(m.tracker_addr, req)
+                if r.get("ok"):
+                    print(f"{time.strftime('%H:%M:%S')}  seeders {r['seeders']}  "
+                          f"leechers {r['leechers']}  total {r['total_peers']}", flush=True)
+                else:
+                    print(f"tracker error: {r.get('error')}", flush=True)
+            except (OSError, ValueError) as e:
+                print(f"tracker unreachable: {e}", flush=True)
+            if not every:
+                return 0
+            time.sleep(every)
+    except KeyboardInterrupt:
+        return 0
+
+
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="P2P tracker")
+    ap = argparse.ArgumentParser(description="P2P tracker (or, with --scrape, a scrape client)")
     ap.add_argument("--host", default="0.0.0.0")
     ap.add_argument("--port", type=int, default=TRACKER_PORT)
     ap.add_argument("-v", "--verbose", action="store_true")
+    ap.add_argument("--scrape", metavar="META",
+                    help="do not serve: ask the tracker named in this manifest for swarm counts")
+    ap.add_argument("--every", type=float, metavar="SECONDS",
+                    help="with --scrape: repeat every SECONDS until Ctrl+C")
     args = ap.parse_args(argv)
+    if args.scrape:
+        return scrape_loop(args.scrape, args.every)
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,
                         format="%(asctime)s tracker %(levelname)s %(message)s")
     with TrackerServer((args.host, args.port)) as srv:

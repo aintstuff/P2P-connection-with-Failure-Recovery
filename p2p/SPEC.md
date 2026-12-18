@@ -283,7 +283,7 @@ Default file: 50 MB random data. Every peer and the baseline server run with `--
 | E3c Seeder failure | Proposal | kill the seeder once scrape/availability shows every piece exists among leechers | all leechers still complete |
 | E4 Loss and latency | Proposal (OBJ-2) | netem loss 0/1/5 %, delay 0/50/100 ms | completion time, TCP retransmissions (from capture), hash ok |
 | E5 Integrity | OBJ-2 | one peer with `--corrupt-rate 0.1` | `piece_hash_fail` count, re-fetches, final hash ok, ban after 3 fails |
-| E6 Policy | Instructor (extension) | `--policy sequential` vs `rarest`, seeder leaves at 60% | completion, peers finished, min piece availability over time |
+| E6 Policy | Instructor (extension) | `--policy sequential` vs `rarest`, seeder leaves after uploading one copy of the file (see 11.9) | share of the file the leechers hold when the seeder leaves, peers finished |
 | OBJ-4 Overhead | Proposal | from E2 `bytes` events | `(total - payload) / total` |
 
 Plus one Wireshark capture of a 3-peer transfer as protocol evidence.
@@ -309,3 +309,5 @@ Where the code needed a decision the text above did not make, or had to differ f
 6. **Rate limits.** Failure-triggered `update` announces are sent at most once per second. Redialling a peer that failed or dropped us backs off from 1 s up to 30 s.
 7. **Extra log events and fields (6).** `progress` (have, num_pieces, peers, min_avail; every 1 s, for E6), `request_timeout`, `peer_banned`, `stop`. `peer_dead.reason` can also be `protocol`; duplicate-connection closes are not logged as `peer_dead`. `piece_verified` carries `peers` and `reassigned` (true if a block of the piece was re-requested after a failure; use it for recovery time).
 8. **Extra files.** `common/eventlog.py` (JSONL logger shared by peers, the HTTP client and the runner), `tests/__init__.py`, `tests/test_tracker.py`, `tests/test_e2e.py`.
+9. **E6 trigger.** "Seeder leaves at 60%" cannot separate the policies: if the seeder has uploaded only 60% of the file, at most 60% exists in the swarm under either policy. The runner instead removes the seeder once it has uploaded one file's worth of data. Rarest-first spreads that upload over different pieces; sequential sends the same first pieces to every leecher. The metric is the share of the file the leechers still hold together (dry run, 10 MB, 4 leechers: about 85% rarest vs 33% sequential).
+10. **Experiment runner (bench/).** Tracker on host `trk` (10.0.0.100), peers on h1..hN (10.0.0.i), one switch. Each run is started fresh (new Mininet network, new processes) and logs to `results/<exp>/<variant>/run<k>/`. Detection time uses the runner's `kill` event (`victim_node` = the killed peer's node id). TCP retransmissions for E4 come from each host's `/proc/net/snmp` counter rather than a capture. netem delay and loss are set per link direction, so with delay D the host-to-host RTT is 4*D.

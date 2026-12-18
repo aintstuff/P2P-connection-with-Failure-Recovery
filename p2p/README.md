@@ -43,6 +43,23 @@ python -m unittest discover -s tests -t . -v
 
 `test_e2e.py` starts real processes and hard-kills a leecher (about 10 s). Set `P2P_SKIP_E2E=1` to skip it.
 
+## Experiments (SPEC section 9)
+
+Run on the Ubuntu VM with Mininet (`sudo apt install mininet`), from this `p2p/` directory:
+
+```bash
+sudo python3 bench/run_experiments.py --list                 # all scenarios
+sudo python3 bench/run_experiments.py --exp E0 E1 E2 E3 E5 E6 # 5 runs each, 50 MB file
+sudo python3 bench/run_experiments.py --exp E4                # loss x delay grid (slowest)
+sudo python3 bench/run_experiments.py --exp WS                # capture for Wireshark
+python3 bench/analyze.py                                      # results/summary.md + results/figs/*.png
+```
+
+Useful flags: `--runs 1 --size-mb 10` for a quick pass, `--variant crash` to pick variants, `--force` to redo finished runs (finished runs are skipped otherwise, so an interrupted batch can be restarted), `--switch lxbr` if `pingall` fails with Open vSwitch. If a run is interrupted, clean up with `sudo mn -c`.
+`--backend local` runs the same scenarios on localhost without root, but without link shaping or link cuts (E3b link, E4 and WS are skipped).
+
+Manual demo network: `sudo python3 bench/topo.py --hosts 5` opens the Mininet CLI. `sudo python3 bench/netem.py set <dev> --delay 50ms --loss 1` shapes any interface.
+
 ## Failure handling, in short
 
 | Failure | Detected by | Time |

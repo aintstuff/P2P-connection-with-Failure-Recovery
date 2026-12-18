@@ -1,0 +1,22 @@
+2026-12-18 05:52:14,683 peer INFO leecher 9876766d listening on port 7001 (0/100 pieces)
+2026-12-18 05:52:14,694 peer INFO connected f1739491 (out 10.0.0.3:7001)
+2026-12-18 05:52:14,711 peer INFO connected c33c6e09 (out 10.0.0.1:7001)
+2026-12-18 05:52:14,718 peer INFO connected 14b9db7a (in 10.0.0.5:38680)
+2026-12-18 05:52:14,732 peer INFO connected 2cf1a85f (in 10.0.0.4:37144)
+2026-12-18 05:53:00,636 peer WARNING peer 14b9db7a dead (reset), released 8 blocks
+2026-12-18 05:53:00,645 peer INFO connected 14b9db7a (in 10.0.0.5:56538)
+2026-12-18 05:53:00,647 peer WARNING peer f1739491 dead (reset), released 8 blocks
+2026-12-18 05:53:00,654 peer WARNING peer 2cf1a85f dead (reset), released 8 blocks
+2026-12-18 05:53:00,654 peer INFO connected 2cf1a85f (in 10.0.0.4:57240)
+2026-12-18 05:53:00,656 peer WARNING peer 14b9db7a dead (reset), released 0 blocks
+2026-12-18 05:53:00,656 peer INFO connected f1739491 (in 10.0.0.3:41034)
+2026-12-18 05:53:00,659 peer INFO connected 2cf1a85f (in 10.0.0.4:48616)
+2026-12-18 05:53:00,662 peer WARNING peer c33c6e09 dead (reset), released 8 blocks
+2026-12-18 05:53:00,664 peer WARNING peer 2cf1a85f dead (reset), released 0 blocks
+2026-12-18 05:53:00,665 peer WARNING peer f1739491 dead (reset), released 0 blocks
+2026-12-18 05:53:02,652 peer INFO connected 14b9db7a (out 10.0.0.5:7001)
+2026-12-18 05:53:02,654 peer INFO connected 2cf1a85f (out 10.0.0.4:7001)
+2026-12-18 05:53:02,657 peer INFO connected c33c6e09 (out 10.0.0.1:7001)
+2026-12-18 05:53:02,664 peer INFO connected f1739491 (out 10.0.0.3:7001)
+2026-12-18 05:53:04,744 peer WARNING peer c33c6e09 dead (reset), released 8 blocks
+2026-12-18 05:53:04,744 peer WARNING tracker unreachable: [Errno 111] Connection refused

@@ -1,0 +1,17 @@
+2026-12-18 06:40:29,573 peer INFO leecher e17b64f5 listening on port 7001 (0/20 pieces)
+2026-12-18 06:40:30,791 peer INFO connected cf40df00 (out 10.0.0.4:7001)
+2026-12-18 06:40:30,792 peer INFO connected 2ab529a0 (out 10.0.0.1:7001)
+2026-12-18 06:40:30,795 peer INFO connected 352f80c4 (out 10.0.0.5:7001)
+2026-12-18 06:40:31,806 peer INFO connected 60b1534b (out 10.0.0.3:7001)
+2026-12-18 06:40:59,791 peer WARNING peer 60b1534b dead (timeout), released 0 blocks
+2026-12-18 06:41:05,295 peer INFO connected 60b1534b (in 10.0.0.3:54822)
+2026-12-18 06:41:05,498 peer WARNING peer cf40df00 dead (timeout), released 8 blocks
+2026-12-18 06:41:07,443 peer INFO connected cf40df00 (out 10.0.0.4:7001)
+2026-12-18 06:41:15,920 peer WARNING peer 60b1534b dead (timeout), released 5 blocks
+2026-12-18 06:41:22,589 peer INFO connected 60b1534b (out 10.0.0.3:7001)
+2026-12-18 06:41:22,589 peer INFO connected 60b1534b (in 10.0.0.3:35340)
+2026-12-18 06:41:23,861 peer WARNING peer cf40df00 dead (reset), released 8 blocks
+2026-12-18 06:41:29,480 peer INFO connected cf40df00 (in 10.0.0.4:46384)
+2026-12-18 06:41:41,047 peer WARNING peer 352f80c4 dead (reset), released 0 blocks
+2026-12-18 06:41:41,333 peer INFO download complete in 71.76 s, file SHA-256 OK; now seeding
+2026-12-18 06:41:44,228 peer WARNING peer cf40df00 dead (reset), released 0 blocks

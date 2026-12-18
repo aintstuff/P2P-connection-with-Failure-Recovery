@@ -1,0 +1,205 @@
+2026-12-18 07:20:55,026 peer INFO leecher a76fa2a1 listening on port 7001 (0/20 pieces)
+2026-12-18 07:20:56,058 peer INFO connected bd0b2b30 (in 10.0.0.5:54090)
+2026-12-18 07:20:56,245 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:20:57,470 peer INFO connected 2c9401a2 (in 10.0.0.2:45322)
+2026-12-18 07:20:57,675 peer INFO connected db8cf5e1 (out 10.0.0.4:7001)
+2026-12-18 07:20:59,692 peer WARNING peer db8cf5e1 dead (timeout), released 0 blocks
+2026-12-18 07:21:01,946 peer WARNING peer 2c9401a2 dead (reset), released 0 blocks
+2026-12-18 07:21:04,680 peer INFO connected 2c9401a2 (out 10.0.0.2:7001)
+2026-12-18 07:21:06,653 peer WARNING peer 4d6e8572 dead (timeout), released 8 blocks
+2026-12-18 07:21:07,863 peer INFO connected db8cf5e1 (out 10.0.0.4:7001)
+2026-12-18 07:21:08,568 peer WARNING peer bd0b2b30 dead (timeout), released 0 blocks
+2026-12-18 07:21:09,783 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:21:11,244 peer WARNING peer 2c9401a2 dead (reset), released 0 blocks
+2026-12-18 07:21:12,483 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:21:12,870 peer WARNING peer db8cf5e1 dead (timeout), released 0 blocks
+2026-12-18 07:21:14,090 peer INFO connected 2c9401a2 (out 10.0.0.2:7001)
+2026-12-18 07:21:14,643 peer INFO connected db8cf5e1 (in 10.0.0.4:41646)
+2026-12-18 07:21:19,134 peer WARNING peer 4d6e8572 dead (timeout), released 8 blocks
+2026-12-18 07:21:19,242 peer WARNING peer bd0b2b30 dead (timeout), released 0 blocks
+2026-12-18 07:21:19,245 peer WARNING peer db8cf5e1 dead (timeout), released 0 blocks
+2026-12-18 07:21:21,558 peer INFO connected db8cf5e1 (out 10.0.0.4:7001)
+2026-12-18 07:21:21,560 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:21:22,575 peer WARNING peer 2c9401a2 dead (timeout), released 0 blocks
+2026-12-18 07:21:24,799 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:21:25,106 peer INFO connected 2c9401a2 (in 10.0.0.2:45014)
+2026-12-18 07:21:27,082 peer WARNING peer 2c9401a2 dead (reset), released 0 blocks
+2026-12-18 07:21:27,625 peer WARNING peer db8cf5e1 dead (timeout), released 0 blocks
+2026-12-18 07:21:29,389 peer INFO connected 2c9401a2 (in 10.0.0.2:48438)
+2026-12-18 07:21:30,079 peer WARNING peer 4d6e8572 dead (timeout), released 8 blocks
+2026-12-18 07:21:30,900 peer WARNING peer bd0b2b30 dead (timeout), released 8 blocks
+2026-12-18 07:21:31,302 peer INFO connected db8cf5e1 (out 10.0.0.4:7001)
+2026-12-18 07:21:32,310 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:21:36,000 peer INFO connected bd0b2b30 (in 10.0.0.5:54738)
+2026-12-18 07:21:36,507 peer WARNING peer 2c9401a2 dead (reset), released 8 blocks
+2026-12-18 07:21:38,329 peer INFO connected 2c9401a2 (in 10.0.0.2:50226)
+2026-12-18 07:21:49,562 peer WARNING peer db8cf5e1 dead (reset), released 0 blocks
+2026-12-18 07:21:50,343 peer WARNING peer 2c9401a2 dead (timeout), released 0 blocks
+2026-12-18 07:21:51,791 peer INFO connected db8cf5e1 (out 10.0.0.4:7001)
+2026-12-18 07:21:52,416 peer WARNING peer bd0b2b30 dead (timeout), released 8 blocks
+2026-12-18 07:21:53,942 peer WARNING peer 4d6e8572 dead (timeout), released 8 blocks
+2026-12-18 07:21:54,845 peer INFO connected bd0b2b30 (in 10.0.0.5:55494)
+2026-12-18 07:21:55,159 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:21:56,973 peer INFO connected 2c9401a2 (in 10.0.0.2:40312)
+2026-12-18 07:21:58,692 peer WARNING peer bd0b2b30 dead (timeout), released 8 blocks
+2026-12-18 07:21:59,924 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:22:01,645 peer WARNING peer db8cf5e1 dead (reset), released 0 blocks
+2026-12-18 07:22:02,863 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:22:06,586 peer INFO connected db8cf5e1 (in 10.0.0.4:58608)
+2026-12-18 07:22:06,867 peer WARNING peer 2c9401a2 dead (reset), released 0 blocks
+2026-12-18 07:22:07,996 peer WARNING peer 4d6e8572 dead (timeout), released 8 blocks
+2026-12-18 07:22:09,225 peer INFO connected 2c9401a2 (out 10.0.0.2:7001)
+2026-12-18 07:22:11,678 peer WARNING peer 2c9401a2 dead (timeout), released 0 blocks
+2026-12-18 07:22:11,984 peer WARNING peer bd0b2b30 dead (timeout), released 1 blocks
+2026-12-18 07:22:13,943 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:22:13,944 peer INFO connected 2c9401a2 (out 10.0.0.2:7001)
+2026-12-18 07:22:13,944 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:22:15,966 peer WARNING peer 2c9401a2 dead (reset), released 0 blocks
+2026-12-18 07:22:17,736 peer INFO connected 2c9401a2 (in 10.0.0.2:40180)
+2026-12-18 07:22:19,223 peer WARNING peer db8cf5e1 dead (timeout), released 0 blocks
+2026-12-18 07:22:20,433 peer WARNING peer bd0b2b30 dead (reset), released 0 blocks
+2026-12-18 07:22:21,445 peer WARNING peer 4d6e8572 dead (timeout), released 8 blocks
+2026-12-18 07:22:21,646 peer INFO connected db8cf5e1 (out 10.0.0.4:7001)
+2026-12-18 07:22:22,245 peer INFO connected bd0b2b30 (in 10.0.0.5:33782)
+2026-12-18 07:22:23,675 peer WARNING peer bd0b2b30 dead (reset), released 0 blocks
+2026-12-18 07:22:23,676 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:22:24,904 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:22:28,764 peer WARNING peer bd0b2b30 dead (timeout), released 0 blocks
+2026-12-18 07:22:31,391 peer WARNING peer db8cf5e1 dead (reset), released 0 blocks
+2026-12-18 07:22:32,052 peer INFO connected bd0b2b30 (in 10.0.0.5:47954)
+2026-12-18 07:22:32,610 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:22:33,057 peer WARNING peer 2c9401a2 dead (timeout), released 8 blocks
+2026-12-18 07:22:35,564 peer INFO connected db8cf5e1 (out 10.0.0.4:7001)
+2026-12-18 07:22:35,567 peer INFO connected 2c9401a2 (out 10.0.0.2:7001)
+2026-12-18 07:22:35,666 peer INFO connected 2c9401a2 (in 10.0.0.2:55814)
+2026-12-18 07:22:38,543 peer WARNING peer bd0b2b30 dead (timeout), released 8 blocks
+2026-12-18 07:22:39,552 peer WARNING peer 2c9401a2 dead (timeout), released 8 blocks
+2026-12-18 07:22:40,781 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:22:40,962 peer WARNING peer 4d6e8572 dead (timeout), released 8 blocks
+2026-12-18 07:22:41,250 peer INFO connected 2c9401a2 (in 10.0.0.2:57492)
+2026-12-18 07:22:42,756 peer WARNING peer db8cf5e1 dead (timeout), released 8 blocks
+2026-12-18 07:22:43,983 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:22:46,572 peer INFO connected db8cf5e1 (in 10.0.0.4:41536)
+2026-12-18 07:22:48,298 peer WARNING peer bd0b2b30 dead (timeout), released 8 blocks
+2026-12-18 07:22:48,805 peer WARNING peer 4d6e8572 dead (timeout), released 8 blocks
+2026-12-18 07:22:49,734 peer WARNING peer 2c9401a2 dead (reset), released 8 blocks
+2026-12-18 07:22:50,660 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:22:50,663 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:22:50,964 peer WARNING peer db8cf5e1 dead (reset), released 8 blocks
+2026-12-18 07:22:52,408 peer INFO connected 2c9401a2 (out 10.0.0.2:7001)
+2026-12-18 07:22:52,830 peer INFO connected db8cf5e1 (in 10.0.0.4:41538)
+2026-12-18 07:22:54,830 peer WARNING peer 2c9401a2 dead (timeout), released 0 blocks
+2026-12-18 07:22:54,896 peer INFO connected 2c9401a2 (in 10.0.0.2:54254)
+2026-12-18 07:22:57,399 peer WARNING peer 2c9401a2 dead (timeout), released 1 blocks
+2026-12-18 07:23:01,886 peer WARNING peer bd0b2b30 dead (reset), released 8 blocks
+2026-12-18 07:23:03,112 peer INFO connected 2c9401a2 (out 10.0.0.2:7001)
+2026-12-18 07:23:03,133 peer WARNING peer db8cf5e1 dead (reset), released 0 blocks
+2026-12-18 07:23:03,791 peer WARNING peer 4d6e8572 dead (timeout), released 8 blocks
+2026-12-18 07:23:04,374 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:23:06,139 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:23:08,172 peer WARNING peer 2c9401a2 dead (timeout), released 0 blocks
+2026-12-18 07:23:09,260 peer INFO connected db8cf5e1 (in 10.0.0.4:35808)
+2026-12-18 07:23:09,906 peer WARNING peer bd0b2b30 dead (timeout), released 8 blocks
+2026-12-18 07:23:11,388 peer INFO connected 2c9401a2 (out 10.0.0.2:7001)
+2026-12-18 07:23:12,405 peer WARNING peer db8cf5e1 dead (timeout), released 8 blocks
+2026-12-18 07:23:13,623 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:23:16,780 peer WARNING peer 4d6e8572 dead (timeout), released 8 blocks
+2026-12-18 07:23:18,664 peer INFO connected db8cf5e1 (in 10.0.0.4:45928)
+2026-12-18 07:23:19,026 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:23:19,072 peer WARNING peer db8cf5e1 dead (reset), released 0 blocks
+2026-12-18 07:23:19,545 peer INFO connected db8cf5e1 (out 10.0.0.4:7001)
+2026-12-18 07:23:22,959 peer WARNING peer bd0b2b30 dead (timeout), released 8 blocks
+2026-12-18 07:23:23,060 peer WARNING peer 2c9401a2 dead (timeout), released 0 blocks
+2026-12-18 07:23:24,472 peer WARNING peer db8cf5e1 dead (timeout), released 3 blocks
+2026-12-18 07:23:26,206 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:23:27,555 peer WARNING peer 4d6e8572 dead (reset), released 8 blocks
+2026-12-18 07:23:30,540 peer WARNING peer bd0b2b30 dead (timeout), released 8 blocks
+2026-12-18 07:23:31,754 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:23:32,878 peer INFO connected db8cf5e1 (in 10.0.0.4:33954)
+2026-12-18 07:23:34,196 peer INFO connected 2c9401a2 (out 10.0.0.2:7001)
+2026-12-18 07:23:34,711 peer INFO connected bd0b2b30 (in 10.0.0.5:33412)
+2026-12-18 07:23:35,242 peer WARNING peer bd0b2b30 dead (reset), released 8 blocks
+2026-12-18 07:23:35,753 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:23:37,774 peer WARNING peer bd0b2b30 dead (timeout), released 8 blocks
+2026-12-18 07:23:39,820 peer INFO connected bd0b2b30 (in 10.0.0.5:43424)
+2026-12-18 07:23:42,825 peer WARNING peer 2c9401a2 dead (timeout), released 4 blocks
+2026-12-18 07:23:46,377 peer WARNING peer 4d6e8572 dead (timeout), released 8 blocks
+2026-12-18 07:23:47,595 peer INFO connected 2c9401a2 (out 10.0.0.2:7001)
+2026-12-18 07:23:50,441 peer WARNING peer bd0b2b30 dead (timeout), released 8 blocks
+2026-12-18 07:23:52,840 peer INFO connected bd0b2b30 (in 10.0.0.5:53774)
+2026-12-18 07:23:53,042 peer WARNING peer db8cf5e1 dead (timeout), released 8 blocks
+2026-12-18 07:23:59,177 peer WARNING peer 2c9401a2 dead (timeout), released 8 blocks
+2026-12-18 07:24:00,677 peer INFO connected db8cf5e1 (out 10.0.0.4:7001)
+2026-12-18 07:24:00,682 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:24:02,115 peer INFO connected 2c9401a2 (out 10.0.0.2:7001)
+2026-12-18 07:24:06,723 peer WARNING peer 4d6e8572 dead (timeout), released 8 blocks
+2026-12-18 07:24:08,839 peer WARNING peer bd0b2b30 dead (timeout), released 0 blocks
+2026-12-18 07:24:09,443 peer WARNING peer db8cf5e1 dead (timeout), released 0 blocks
+2026-12-18 07:24:11,073 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:24:11,143 peer INFO connected db8cf5e1 (in 10.0.0.4:42110)
+2026-12-18 07:24:11,523 peer WARNING peer 2c9401a2 dead (reset), released 0 blocks
+2026-12-18 07:24:12,756 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:24:13,171 peer INFO connected 2c9401a2 (in 10.0.0.2:52130)
+2026-12-18 07:24:16,047 peer WARNING peer bd0b2b30 dead (reset), released 8 blocks
+2026-12-18 07:24:24,187 peer WARNING peer db8cf5e1 dead (timeout), released 0 blocks
+2026-12-18 07:24:24,792 peer INFO connected bd0b2b30 (in 10.0.0.5:36516)
+2026-12-18 07:24:25,510 peer WARNING peer 4d6e8572 dead (timeout), released 8 blocks
+2026-12-18 07:24:26,736 peer INFO connected db8cf5e1 (out 10.0.0.4:7001)
+2026-12-18 07:24:29,374 peer WARNING peer 2c9401a2 dead (timeout), released 8 blocks
+2026-12-18 07:24:30,989 peer INFO connected 2c9401a2 (in 10.0.0.2:36782)
+2026-12-18 07:24:31,352 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:24:31,489 peer WARNING peer db8cf5e1 dead (timeout), released 7 blocks
+2026-12-18 07:24:32,907 peer WARNING peer 4d6e8572 dead (timeout), released 8 blocks
+2026-12-18 07:24:37,010 peer WARNING peer 2c9401a2 dead (timeout), released 8 blocks
+2026-12-18 07:24:37,788 peer INFO connected db8cf5e1 (in 10.0.0.4:41784)
+2026-12-18 07:24:38,226 peer INFO connected db8cf5e1 (out 10.0.0.4:7001)
+2026-12-18 07:24:39,292 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:24:39,323 peer INFO connected 2c9401a2 (in 10.0.0.2:44636)
+2026-12-18 07:24:41,380 peer WARNING peer bd0b2b30 dead (reset), released 0 blocks
+2026-12-18 07:24:42,256 peer INFO connected bd0b2b30 (in 10.0.0.5:53928)
+2026-12-18 07:24:45,664 peer WARNING peer 4d6e8572 dead (reset), released 8 blocks
+2026-12-18 07:24:46,992 peer WARNING peer bd0b2b30 dead (reset), released 0 blocks
+2026-12-18 07:24:48,172 peer WARNING peer 2c9401a2 dead (timeout), released 2 blocks
+2026-12-18 07:24:48,959 peer INFO connected bd0b2b30 (in 10.0.0.5:43300)
+2026-12-18 07:24:49,393 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:24:52,641 peer INFO connected 2c9401a2 (in 10.0.0.2:38674)
+2026-12-18 07:24:55,125 peer WARNING peer bd0b2b30 dead (reset), released 0 blocks
+2026-12-18 07:24:55,710 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:24:59,796 peer WARNING peer db8cf5e1 dead (reset), released 0 blocks
+2026-12-18 07:25:01,041 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:25:01,933 peer INFO connected db8cf5e1 (in 10.0.0.4:44512)
+2026-12-18 07:25:03,946 peer WARNING peer 2c9401a2 dead (timeout), released 0 blocks
+2026-12-18 07:25:06,178 peer WARNING peer db8cf5e1 dead (reset), released 0 blocks
+2026-12-18 07:25:06,336 peer WARNING peer bd0b2b30 dead (reset), released 0 blocks
+2026-12-18 07:25:06,874 peer INFO connected 2c9401a2 (in 10.0.0.2:40958)
+2026-12-18 07:25:08,261 peer INFO connected db8cf5e1 (in 10.0.0.4:41328)
+2026-12-18 07:25:08,667 peer WARNING peer db8cf5e1 dead (reset), released 0 blocks
+2026-12-18 07:25:08,668 peer INFO connected db8cf5e1 (out 10.0.0.4:7001)
+2026-12-18 07:25:08,673 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:25:12,286 peer WARNING peer 4d6e8572 dead (timeout), released 8 blocks
+2026-12-18 07:25:13,765 peer WARNING peer db8cf5e1 dead (timeout), released 0 blocks
+2026-12-18 07:25:14,993 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:25:15,406 peer WARNING peer 2c9401a2 dead (timeout), released 0 blocks
+2026-12-18 07:25:16,708 peer WARNING peer bd0b2b30 dead (reset), released 0 blocks
+2026-12-18 07:25:17,626 peer INFO connected 2c9401a2 (in 10.0.0.2:60280)
+2026-12-18 07:25:18,153 peer INFO connected db8cf5e1 (out 10.0.0.4:7001)
+2026-12-18 07:25:19,354 peer WARNING peer 4d6e8572 dead (timeout), released 8 blocks
+2026-12-18 07:25:20,576 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:25:22,622 peer WARNING peer 2c9401a2 dead (timeout), released 0 blocks
+2026-12-18 07:25:24,915 peer INFO connected 2c9401a2 (out 10.0.0.2:7001)
+2026-12-18 07:25:28,744 peer WARNING peer db8cf5e1 dead (reset), released 0 blocks
+2026-12-18 07:25:29,972 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:25:30,146 peer WARNING peer bd0b2b30 dead (timeout), released 0 blocks
+2026-12-18 07:25:31,378 peer INFO connected db8cf5e1 (out 10.0.0.4:7001)
+2026-12-18 07:25:31,460 peer WARNING peer 2c9401a2 dead (timeout), released 0 blocks
+2026-12-18 07:25:33,241 peer WARNING peer 4d6e8572 dead (reset), released 8 blocks
+2026-12-18 07:25:35,040 peer INFO connected bd0b2b30 (out 10.0.0.5:7001)
+2026-12-18 07:25:35,459 peer INFO connected 2c9401a2 (out 10.0.0.2:7001)
+2026-12-18 07:25:36,505 peer INFO connected 4d6e8572 (out 10.0.0.1:7001)
+2026-12-18 07:25:37,295 peer WARNING peer db8cf5e1 dead (reset), released 0 blocks
+2026-12-18 07:25:38,525 peer WARNING peer 4d6e8572 dead (timeout), released 0 blocks
+2026-12-18 07:25:39,221 peer INFO download complete in 284.20 s, file SHA-256 OK; now seeding
+2026-12-18 07:25:40,794 peer INFO connected db8cf5e1 (out 10.0.0.4:7001)
+2026-12-18 07:25:42,000 peer WARNING peer 2c9401a2 dead (reset), released 0 blocks
+2026-12-18 07:25:44,377 peer WARNING peer db8cf5e1 dead (timeout), released 0 blocks
+2026-12-18 07:25:44,781 peer WARNING tracker unreachable: [Errno 104] Connection reset by peer

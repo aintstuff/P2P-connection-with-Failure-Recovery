@@ -1,0 +1,8 @@
+2026-12-18 06:19:48,181 peer INFO leecher 0e73c388 listening on port 7001 (0/100 pieces)
+2026-12-18 06:19:48,191 peer INFO connected 85697923 (out 10.0.0.4:7001)
+2026-12-18 06:19:48,192 peer INFO connected 13c58fa1 (out 10.0.0.1:7001)
+2026-12-18 06:19:48,200 peer INFO connected 36a3de74 (out 10.0.0.2:7001)
+2026-12-18 06:19:48,234 peer INFO connected 4c525be9 (in 10.0.0.5:38588)
+2026-12-18 06:20:33,371 peer WARNING peer 13c58fa1 dead (reset), released 8 blocks
+2026-12-18 06:20:57,551 peer WARNING peer 36a3de74 dead (reset), released 0 blocks
+2026-12-18 06:20:57,555 peer WARNING tracker unreachable: [Errno 111] Connection refused

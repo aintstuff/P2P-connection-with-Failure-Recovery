@@ -1,0 +1,19 @@
+2026-12-18 05:39:41,479 peer INFO leecher 1ce42d78 listening on port 7001 (0/100 pieces)
+2026-12-18 05:39:41,509 peer INFO connected c7c9d5f4 (out 10.0.0.5:7001)
+2026-12-18 05:39:41,515 peer INFO connected 61a0ee3b (out 10.0.0.1:7001)
+2026-12-18 05:39:41,517 peer INFO connected b3228b7d (out 10.0.0.3:7001)
+2026-12-18 05:39:41,521 peer INFO connected 24d37101 (out 10.0.0.6:7001)
+2026-12-18 05:39:41,524 peer INFO connected f00938ff (out 10.0.0.7:7001)
+2026-12-18 05:39:41,528 peer INFO connected ab37d0ba (out 10.0.0.4:7001)
+2026-12-18 05:39:41,531 peer INFO connected 2c6ccae1 (out 10.0.0.2:7001)
+2026-12-18 05:39:41,536 peer INFO connected 852017fe (out 10.0.0.8:7001)
+2026-12-18 05:40:34,431 peer INFO download complete in 52.95 s, file SHA-256 OK; now seeding
+2026-12-18 05:40:38,856 peer WARNING peer 61a0ee3b dead (reset), released 0 blocks
+2026-12-18 05:40:38,859 peer WARNING tracker unreachable: [Errno 111] Connection refused
+2026-12-18 05:40:38,972 peer WARNING peer 2c6ccae1 dead (reset), released 0 blocks
+2026-12-18 05:40:39,081 peer WARNING peer b3228b7d dead (reset), released 0 blocks
+2026-12-18 05:40:39,188 peer WARNING peer ab37d0ba dead (reset), released 0 blocks
+2026-12-18 05:40:39,294 peer WARNING peer c7c9d5f4 dead (reset), released 0 blocks
+2026-12-18 05:40:39,403 peer WARNING peer 24d37101 dead (reset), released 0 blocks
+2026-12-18 05:40:39,509 peer WARNING peer f00938ff dead (reset), released 0 blocks
+2026-12-18 05:40:39,614 peer WARNING peer 852017fe dead (reset), released 0 blocks

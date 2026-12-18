@@ -1,0 +1,37 @@
+2026-12-18 05:56:44,146 peer INFO leecher 9f2fccc7 listening on port 7001 (0/100 pieces)
+2026-12-18 05:56:44,170 peer INFO connected 7bedf5ba (in 10.0.0.3:37214)
+2026-12-18 05:56:44,171 peer INFO connected ec6a22b7 (out 10.0.0.5:7001)
+2026-12-18 05:56:44,173 peer INFO connected 98e8cf11 (out 10.0.0.4:7001)
+2026-12-18 05:56:44,178 peer INFO connected 1fb8b0af (out 10.0.0.1:7001)
+2026-12-18 05:57:08,412 peer WARNING peer ec6a22b7 dead (timeout), released 0 blocks
+2026-12-18 05:57:08,413 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:08,515 peer WARNING peer 7bedf5ba dead (timeout), released 0 blocks
+2026-12-18 05:57:08,516 peer WARNING peer 98e8cf11 dead (timeout), released 0 blocks
+2026-12-18 05:57:08,617 peer WARNING peer 1fb8b0af dead (timeout), released 8 blocks
+2026-12-18 05:57:09,414 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:10,414 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:11,415 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:12,417 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:13,418 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:14,418 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:15,419 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:16,420 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:17,420 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:18,421 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:19,422 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:20,427 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:21,428 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:22,429 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:23,429 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:24,430 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:25,431 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:26,432 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:27,434 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:28,437 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:29,437 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:30,438 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:31,446 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:32,448 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:33,458 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:34,474 peer WARNING tracker unreachable: [Errno 101] Network is unreachable
+2026-12-18 05:57:35,479 peer WARNING tracker unreachable: [Errno 101] Network is unreachable

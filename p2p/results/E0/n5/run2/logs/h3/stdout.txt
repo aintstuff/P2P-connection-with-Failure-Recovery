@@ -1,0 +1,1 @@
+/home/vboxuser/cnp/p2p/results/E0/n5/run2/dl/h3/file_50MB.bin: 52428800 bytes in 214.98 s (0.24 MB/s), sha256 7914e3e29eaf67ed38b98ebfab214135786422d4fbc5334d05997eaa4506b2cf, hash OK

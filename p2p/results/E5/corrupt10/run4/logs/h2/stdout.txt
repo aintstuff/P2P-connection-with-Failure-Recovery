@@ -1,0 +1,7 @@
+2026-12-18 06:09:03,123 peer INFO seeder b01ecfbf listening on port 7001 (100/100 pieces)
+2026-12-18 06:09:03,350 peer INFO connected ceea64a4 (in 10.0.0.5:43058)
+2026-12-18 06:09:03,355 peer INFO connected cc678e39 (in 10.0.0.4:59704)
+2026-12-18 06:09:03,403 peer INFO connected d7e58897 (in 10.0.0.3:54798)
+2026-12-18 06:09:06,057 peer WARNING peer d7e58897 dead (reset), released 0 blocks
+2026-12-18 06:09:06,660 peer WARNING peer ceea64a4 dead (reset), released 0 blocks
+2026-12-18 06:09:06,846 peer WARNING peer cc678e39 dead (reset), released 0 blocks

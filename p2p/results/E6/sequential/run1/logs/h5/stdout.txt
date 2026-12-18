@@ -1,0 +1,10 @@
+2026-12-18 06:17:09,075 peer INFO leecher 1bf9bf46 listening on port 7001 (0/100 pieces)
+2026-12-18 06:17:09,089 peer INFO connected 4559ddec (out 10.0.0.4:7001)
+2026-12-18 06:17:09,090 peer INFO connected f5fd8150 (out 10.0.0.1:7001)
+2026-12-18 06:17:09,096 peer INFO connected 096487ba (out 10.0.0.3:7001)
+2026-12-18 06:17:09,128 peer INFO connected 3f32e835 (in 10.0.0.2:44724)
+2026-12-18 06:17:53,708 peer WARNING peer f5fd8150 dead (reset), released 8 blocks
+2026-12-18 06:18:33,930 peer WARNING peer 096487ba dead (reset), released 0 blocks
+2026-12-18 06:18:33,958 peer WARNING peer 4559ddec dead (reset), released 0 blocks
+2026-12-18 06:18:33,959 peer WARNING peer 3f32e835 dead (reset), released 0 blocks
+2026-12-18 06:18:33,970 peer WARNING tracker unreachable: [Errno 104] Connection reset by peer

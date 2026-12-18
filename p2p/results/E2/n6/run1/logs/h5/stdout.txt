@@ -1,0 +1,13 @@
+2026-12-18 05:32:46,268 peer INFO leecher fb1998ff listening on port 7001 (0/100 pieces)
+2026-12-18 05:32:46,281 peer INFO connected e76500b6 (out 10.0.0.6:7001)
+2026-12-18 05:32:46,282 peer INFO connected 30f5f909 (out 10.0.0.1:7001)
+2026-12-18 05:32:46,287 peer INFO connected c780b04b (out 10.0.0.4:7001)
+2026-12-18 05:32:46,288 peer INFO connected 2a37264b (out 10.0.0.2:7001)
+2026-12-18 05:32:46,291 peer INFO connected 7a4436eb (out 10.0.0.3:7001)
+2026-12-18 05:32:46,310 peer INFO connected 8760731a (in 10.0.0.7:38804)
+2026-12-18 05:33:33,514 peer INFO download complete in 47.25 s, file SHA-256 OK; now seeding
+2026-12-18 05:33:38,047 peer WARNING peer 30f5f909 dead (reset), released 0 blocks
+2026-12-18 05:33:38,049 peer WARNING tracker unreachable: [Errno 111] Connection refused
+2026-12-18 05:33:38,160 peer WARNING peer 2a37264b dead (reset), released 0 blocks
+2026-12-18 05:33:38,262 peer WARNING peer 7a4436eb dead (reset), released 0 blocks
+2026-12-18 05:33:38,369 peer WARNING peer c780b04b dead (reset), released 0 blocks

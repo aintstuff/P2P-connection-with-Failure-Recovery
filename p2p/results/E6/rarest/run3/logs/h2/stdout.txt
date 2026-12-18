@@ -1,0 +1,6 @@
+2026-12-18 06:13:08,749 peer INFO leecher e9d0bdf0 listening on port 7001 (0/100 pieces)
+2026-12-18 06:13:08,764 peer INFO connected 450f35c7 (out 10.0.0.1:7001)
+2026-12-18 06:13:08,767 peer INFO connected e59ed5e1 (in 10.0.0.3:35118)
+2026-12-18 06:13:08,772 peer INFO connected 2706eaa7 (in 10.0.0.4:45234)
+2026-12-18 06:13:08,812 peer INFO connected c198be7b (in 10.0.0.5:52540)
+2026-12-18 06:13:51,284 peer WARNING peer 450f35c7 dead (reset), released 8 blocks

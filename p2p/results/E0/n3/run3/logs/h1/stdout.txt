@@ -1,0 +1,4 @@
+serving file_50MB.bin on http://0.0.0.0:8000/ (limit 1250000 B/s)
+10.0.0.3 "GET /file_50MB.bin HTTP/1.1" 200 -
+10.0.0.2 "GET /file_50MB.bin HTTP/1.1" 200 -
+10.0.0.4 "GET /file_50MB.bin HTTP/1.1" 200 -

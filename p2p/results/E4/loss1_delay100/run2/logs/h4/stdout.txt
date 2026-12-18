@@ -1,0 +1,15 @@
+2026-12-18 06:37:29,411 peer INFO leecher 377dfecd listening on port 7001 (0/20 pieces)
+2026-12-18 06:37:30,444 peer INFO connected d7806b4e (in 10.0.0.2:48804)
+2026-12-18 06:37:30,488 peer INFO connected a80bbaf4 (in 10.0.0.5:42950)
+2026-12-18 06:37:30,635 peer INFO connected a960df5e (out 10.0.0.1:7001)
+2026-12-18 06:37:31,710 peer INFO connected 5aa1c2ea (out 10.0.0.3:7001)
+2026-12-18 06:37:35,262 peer WARNING peer d7806b4e dead (reset), released 0 blocks
+2026-12-18 06:37:41,136 peer INFO connected d7806b4e (in 10.0.0.2:53734)
+2026-12-18 06:37:41,923 peer INFO connected d7806b4e (out 10.0.0.2:7001)
+2026-12-18 06:38:00,632 peer WARNING peer 5aa1c2ea dead (reset), released 8 blocks
+2026-12-18 06:38:06,397 peer INFO connected 5aa1c2ea (in 10.0.0.3:54026)
+2026-12-18 06:38:23,149 peer WARNING peer a80bbaf4 dead (reset), released 0 blocks
+2026-12-18 06:38:24,985 peer INFO connected a80bbaf4 (in 10.0.0.5:50838)
+2026-12-18 06:38:35,617 peer INFO download complete in 66.21 s, file SHA-256 OK; now seeding
+2026-12-18 06:38:42,066 peer WARNING peer a960df5e dead (reset), released 0 blocks
+2026-12-18 06:38:47,020 peer WARNING peer d7806b4e dead (reset), released 0 blocks

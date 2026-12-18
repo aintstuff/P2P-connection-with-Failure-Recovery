@@ -1,0 +1,8 @@
+2026-12-18 11:04:09,494 peer INFO seeder 700c8941 listening on port 7001 (100/100 pieces)
+2026-12-18 11:04:09,707 peer INFO connected 750db5b9 (in 10.0.0.3:41644)
+2026-12-18 11:04:09,722 peer INFO connected df640970 (in 10.0.0.4:38412)
+2026-12-18 11:04:09,749 peer INFO connected 5a0f9530 (in 10.0.0.5:47402)
+2026-12-18 11:04:12,883 peer WARNING peer 750db5b9 dead (reset), released 0 blocks
+2026-12-18 11:04:12,949 peer WARNING peer 5a0f9530 dead (reset), released 0 blocks
+2026-12-18 11:04:13,398 peer WARNING peer df640970 dead (reset), released 0 blocks
+2026-12-18 11:04:59,938 peer WARNING tracker unreachable: [Errno 111] Connection refused

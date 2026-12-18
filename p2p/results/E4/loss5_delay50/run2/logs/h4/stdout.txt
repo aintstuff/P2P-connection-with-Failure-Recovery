@@ -1,0 +1,101 @@
+2026-12-18 06:47:55,913 peer INFO leecher e3061f72 listening on port 7001 (0/20 pieces)
+2026-12-18 06:47:56,534 peer INFO connected 6f863a05 (out 10.0.0.1:7001)
+2026-12-18 06:47:56,537 peer INFO connected caf80192 (out 10.0.0.5:7001)
+2026-12-18 06:47:56,787 peer INFO connected 1e35bd87 (out 10.0.0.2:7001)
+2026-12-18 06:47:57,629 peer INFO connected 0101f727 (in 10.0.0.3:52758)
+2026-12-18 06:47:58,865 peer WARNING peer caf80192 dead (reset), released 0 blocks
+2026-12-18 06:48:04,706 peer INFO connected caf80192 (out 10.0.0.5:7001)
+2026-12-18 06:48:07,054 peer WARNING peer 6f863a05 dead (timeout), released 8 blocks
+2026-12-18 06:48:10,514 peer WARNING peer caf80192 dead (reset), released 0 blocks
+2026-12-18 06:48:12,174 peer INFO connected caf80192 (out 10.0.0.5:7001)
+2026-12-18 06:48:12,183 peer INFO connected 6f863a05 (out 10.0.0.1:7001)
+2026-12-18 06:48:12,528 peer WARNING peer 0101f727 dead (timeout), released 8 blocks
+2026-12-18 06:48:18,361 peer INFO connected 0101f727 (out 10.0.0.3:7001)
+2026-12-18 06:48:18,492 peer INFO connected 0101f727 (in 10.0.0.3:39394)
+2026-12-18 06:48:19,415 peer WARNING peer caf80192 dead (reset), released 0 blocks
+2026-12-18 06:48:20,470 peer WARNING peer 6f863a05 dead (timeout), released 8 blocks
+2026-12-18 06:48:20,827 peer INFO connected caf80192 (in 10.0.0.5:59634)
+2026-12-18 06:48:27,378 peer INFO connected 6f863a05 (out 10.0.0.1:7001)
+2026-12-18 06:48:32,454 peer WARNING peer 6f863a05 dead (timeout), released 8 blocks
+2026-12-18 06:48:34,956 peer WARNING peer caf80192 dead (reset), released 0 blocks
+2026-12-18 06:48:35,577 peer INFO connected 6f863a05 (out 10.0.0.1:7001)
+2026-12-18 06:48:36,476 peer WARNING peer 1e35bd87 dead (reset), released 0 blocks
+2026-12-18 06:48:40,932 peer WARNING peer 6f863a05 dead (timeout), released 8 blocks
+2026-12-18 06:48:41,322 peer INFO connected 1e35bd87 (in 10.0.0.2:43948)
+2026-12-18 06:48:41,398 peer INFO connected caf80192 (in 10.0.0.5:43102)
+2026-12-18 06:48:46,770 peer INFO connected 6f863a05 (out 10.0.0.1:7001)
+2026-12-18 06:48:48,931 peer WARNING peer 1e35bd87 dead (timeout), released 8 blocks
+2026-12-18 06:48:51,287 peer INFO connected 1e35bd87 (in 10.0.0.2:53126)
+2026-12-18 06:49:04,935 peer WARNING peer 6f863a05 dead (timeout), released 8 blocks
+2026-12-18 06:49:07,100 peer WARNING peer 0101f727 dead (reset), released 0 blocks
+2026-12-18 06:49:07,546 peer INFO connected 6f863a05 (out 10.0.0.1:7001)
+2026-12-18 06:49:12,716 peer INFO connected 0101f727 (in 10.0.0.3:56152)
+2026-12-18 06:49:16,651 peer WARNING peer caf80192 dead (timeout), released 8 blocks
+2026-12-18 06:49:21,932 peer INFO connected caf80192 (in 10.0.0.5:36094)
+2026-12-18 06:49:26,773 peer WARNING peer 0101f727 dead (timeout), released 0 blocks
+2026-12-18 06:49:31,135 peer WARNING peer 6f863a05 dead (timeout), released 8 blocks
+2026-12-18 06:49:32,060 peer INFO connected 0101f727 (out 10.0.0.3:7001)
+2026-12-18 06:49:35,969 peer WARNING peer 1e35bd87 dead (reset), released 0 blocks
+2026-12-18 06:49:36,584 peer INFO connected 6f863a05 (out 10.0.0.1:7001)
+2026-12-18 06:49:37,370 peer INFO connected 1e35bd87 (in 10.0.0.2:48796)
+2026-12-18 06:49:39,746 peer WARNING peer caf80192 dead (timeout), released 8 blocks
+2026-12-18 06:49:41,936 peer WARNING peer 0101f727 dead (reset), released 8 blocks
+2026-12-18 06:49:44,017 peer INFO connected caf80192 (in 10.0.0.5:58776)
+2026-12-18 06:49:44,094 peer INFO connected 0101f727 (in 10.0.0.3:57962)
+2026-12-18 06:49:45,754 peer WARNING peer 6f863a05 dead (timeout), released 8 blocks
+2026-12-18 06:49:51,578 peer INFO connected 6f863a05 (out 10.0.0.1:7001)
+2026-12-18 06:49:51,726 peer WARNING peer 0101f727 dead (timeout), released 8 blocks
+2026-12-18 06:49:53,468 peer INFO connected 0101f727 (in 10.0.0.3:60812)
+2026-12-18 06:49:54,598 peer WARNING peer 6f863a05 dead (timeout), released 8 blocks
+2026-12-18 06:49:57,453 peer WARNING peer 1e35bd87 dead (timeout), released 3 blocks
+2026-12-18 06:49:59,759 peer INFO connected 1e35bd87 (in 10.0.0.2:41842)
+2026-12-18 06:50:03,894 peer INFO connected 6f863a05 (out 10.0.0.1:7001)
+2026-12-18 06:50:05,055 peer WARNING peer caf80192 dead (timeout), released 5 blocks
+2026-12-18 06:50:09,229 peer WARNING peer 0101f727 dead (reset), released 0 blocks
+2026-12-18 06:50:09,454 peer INFO connected caf80192 (in 10.0.0.5:42422)
+2026-12-18 06:50:13,616 peer WARNING peer 1e35bd87 dead (timeout), released 8 blocks
+2026-12-18 06:50:14,238 peer INFO connected 0101f727 (out 10.0.0.3:7001)
+2026-12-18 06:50:15,840 peer INFO connected 1e35bd87 (in 10.0.0.2:60344)
+2026-12-18 06:50:23,314 peer WARNING peer caf80192 dead (reset), released 8 blocks
+2026-12-18 06:50:24,739 peer INFO connected caf80192 (in 10.0.0.5:36154)
+2026-12-18 06:50:28,346 peer WARNING peer 0101f727 dead (reset), released 0 blocks
+2026-12-18 06:50:31,281 peer WARNING peer 1e35bd87 dead (timeout), released 0 blocks
+2026-12-18 06:50:34,893 peer WARNING peer caf80192 dead (timeout), released 0 blocks
+2026-12-18 06:50:35,531 peer INFO connected 1e35bd87 (out 10.0.0.2:7001)
+2026-12-18 06:50:35,532 peer INFO connected 0101f727 (out 10.0.0.3:7001)
+2026-12-18 06:50:39,897 peer WARNING peer 1e35bd87 dead (reset), released 1 blocks
+2026-12-18 06:50:40,523 peer INFO connected caf80192 (out 10.0.0.5:7001)
+2026-12-18 06:50:45,454 peer INFO connected 1e35bd87 (in 10.0.0.2:44818)
+2026-12-18 06:50:47,677 peer WARNING peer 1e35bd87 dead (reset), released 0 blocks
+2026-12-18 06:50:50,364 peer INFO connected 1e35bd87 (out 10.0.0.2:7001)
+2026-12-18 06:50:54,741 peer WARNING peer 1e35bd87 dead (timeout), released 0 blocks
+2026-12-18 06:50:59,565 peer WARNING peer caf80192 dead (timeout), released 8 blocks
+2026-12-18 06:51:00,200 peer INFO connected 1e35bd87 (out 10.0.0.2:7001)
+2026-12-18 06:51:04,608 peer INFO connected caf80192 (in 10.0.0.5:57362)
+2026-12-18 06:51:07,206 peer WARNING peer 0101f727 dead (reset), released 0 blocks
+2026-12-18 06:51:08,690 peer WARNING peer caf80192 dead (reset), released 0 blocks
+2026-12-18 06:51:10,371 peer INFO connected 0101f727 (out 10.0.0.3:7001)
+2026-12-18 06:51:10,373 peer INFO connected caf80192 (out 10.0.0.5:7001)
+2026-12-18 06:51:12,296 peer WARNING peer 6f863a05 dead (timeout), released 8 blocks
+2026-12-18 06:51:18,273 peer INFO connected 6f863a05 (out 10.0.0.1:7001)
+2026-12-18 06:51:38,656 peer WARNING peer 0101f727 dead (reset), released 0 blocks
+2026-12-18 06:51:39,909 peer INFO connected 0101f727 (in 10.0.0.3:35066)
+2026-12-18 06:51:40,200 peer WARNING peer 6f863a05 dead (timeout), released 8 blocks
+2026-12-18 06:51:46,308 peer WARNING peer 1e35bd87 dead (timeout), released 8 blocks
+2026-12-18 06:51:46,414 peer INFO connected 6f863a05 (out 10.0.0.1:7001)
+2026-12-18 06:51:47,726 peer WARNING peer 0101f727 dead (timeout), released 0 blocks
+2026-12-18 06:51:52,907 peer INFO connected 1e35bd87 (in 10.0.0.2:47698)
+2026-12-18 06:51:57,648 peer WARNING peer 1e35bd87 dead (timeout), released 1 blocks
+2026-12-18 06:52:03,612 peer INFO connected 0101f727 (out 10.0.0.3:7001)
+2026-12-18 06:52:03,913 peer INFO connected 1e35bd87 (in 10.0.0.2:40598)
+2026-12-18 06:52:05,766 peer WARNING peer caf80192 dead (reset), released 0 blocks
+2026-12-18 06:52:07,596 peer WARNING peer 6f863a05 dead (timeout), released 8 blocks
+2026-12-18 06:52:11,402 peer INFO connected caf80192 (in 10.0.0.5:38764)
+2026-12-18 06:52:11,565 peer WARNING peer 1e35bd87 dead (reset), released 0 blocks
+2026-12-18 06:52:12,190 peer INFO connected 6f863a05 (out 10.0.0.1:7001)
+2026-12-18 06:52:15,247 peer WARNING peer caf80192 dead (timeout), released 0 blocks
+2026-12-18 06:52:15,859 peer INFO connected 1e35bd87 (out 10.0.0.2:7001)
+2026-12-18 06:52:17,224 peer WARNING peer 0101f727 dead (reset), released 0 blocks
+2026-12-18 06:52:22,314 peer INFO download complete in 266.40 s, file SHA-256 OK; now seeding
+2026-12-18 06:52:23,798 peer WARNING peer 6f863a05 dead (timeout), released 0 blocks
+2026-12-18 06:52:31,405 peer WARNING peer 1e35bd87 dead (reset), released 0 blocks

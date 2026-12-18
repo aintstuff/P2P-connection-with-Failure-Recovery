@@ -1,0 +1,98 @@
+2026-12-18 06:43:49,581 peer INFO leecher 7e202b33 listening on port 7001 (0/20 pieces)
+2026-12-18 06:43:50,348 peer INFO connected d1be67b2 (out 10.0.0.3:7001)
+2026-12-18 06:43:50,349 peer INFO connected 01e9f92e (out 10.0.0.5:7001)
+2026-12-18 06:43:50,967 peer INFO connected 671c0e08 (out 10.0.0.2:7001)
+2026-12-18 06:43:53,352 peer WARNING peer 01e9f92e dead (reset), released 0 blocks
+2026-12-18 06:43:54,116 peer INFO connected 752c9fcd (out 10.0.0.1:7001)
+2026-12-18 06:43:54,541 peer INFO connected 01e9f92e (in 10.0.0.5:38032)
+2026-12-18 06:43:56,320 peer WARNING peer 01e9f92e dead (timeout), released 0 blocks
+2026-12-18 06:44:02,280 peer INFO connected 01e9f92e (in 10.0.0.5:32782)
+2026-12-18 06:44:02,715 peer WARNING peer d1be67b2 dead (reset), released 0 blocks
+2026-12-18 06:44:02,934 peer WARNING peer 671c0e08 dead (reset), released 0 blocks
+2026-12-18 06:44:04,511 peer INFO connected d1be67b2 (out 10.0.0.3:7001)
+2026-12-18 06:44:05,154 peer INFO connected 671c0e08 (out 10.0.0.2:7001)
+2026-12-18 06:44:09,522 peer WARNING peer 01e9f92e dead (reset), released 0 blocks
+2026-12-18 06:44:11,758 peer INFO connected 01e9f92e (in 10.0.0.5:33294)
+2026-12-18 06:44:12,503 peer WARNING peer 752c9fcd dead (timeout), released 8 blocks
+2026-12-18 06:44:13,526 peer WARNING peer 01e9f92e dead (reset), released 0 blocks
+2026-12-18 06:44:13,799 peer WARNING peer 671c0e08 dead (reset), released 0 blocks
+2026-12-18 06:44:14,149 peer INFO connected 752c9fcd (out 10.0.0.1:7001)
+2026-12-18 06:44:14,913 peer WARNING peer d1be67b2 dead (reset), released 8 blocks
+2026-12-18 06:44:15,152 peer INFO connected 01e9f92e (out 10.0.0.5:7001)
+2026-12-18 06:44:15,406 peer INFO connected 671c0e08 (in 10.0.0.2:52344)
+2026-12-18 06:44:17,140 peer WARNING peer 01e9f92e dead (reset), released 0 blocks
+2026-12-18 06:44:17,302 peer INFO connected d1be67b2 (out 10.0.0.3:7001)
+2026-12-18 06:44:21,121 peer WARNING peer 752c9fcd dead (timeout), released 8 blocks
+2026-12-18 06:44:21,753 peer INFO connected 01e9f92e (out 10.0.0.5:7001)
+2026-12-18 06:44:22,415 peer INFO connected 01e9f92e (in 10.0.0.5:47582)
+2026-12-18 06:44:24,680 peer WARNING peer 01e9f92e dead (timeout), released 0 blocks
+2026-12-18 06:44:25,301 peer INFO connected 752c9fcd (out 10.0.0.1:7001)
+2026-12-18 06:44:29,955 peer WARNING peer d1be67b2 dead (timeout), released 0 blocks
+2026-12-18 06:44:30,639 peer INFO connected 01e9f92e (out 10.0.0.5:7001)
+2026-12-18 06:44:32,523 peer INFO connected d1be67b2 (out 10.0.0.3:7001)
+2026-12-18 06:44:35,522 peer WARNING peer 752c9fcd dead (timeout), released 8 blocks
+2026-12-18 06:44:40,996 peer WARNING peer 01e9f92e dead (reset), released 0 blocks
+2026-12-18 06:44:41,355 peer INFO connected 752c9fcd (out 10.0.0.1:7001)
+2026-12-18 06:44:44,931 peer WARNING peer d1be67b2 dead (reset), released 0 blocks
+2026-12-18 06:44:45,545 peer INFO connected 01e9f92e (out 10.0.0.5:7001)
+2026-12-18 06:44:47,220 peer WARNING peer 01e9f92e dead (reset), released 0 blocks
+2026-12-18 06:44:47,833 peer INFO connected d1be67b2 (out 10.0.0.3:7001)
+2026-12-18 06:44:50,851 peer WARNING peer 671c0e08 dead (timeout), released 3 blocks
+2026-12-18 06:44:55,173 peer WARNING peer d1be67b2 dead (timeout), released 7 blocks
+2026-12-18 06:44:55,581 peer WARNING peer 752c9fcd dead (timeout), released 8 blocks
+2026-12-18 06:44:55,818 peer INFO connected 01e9f92e (out 10.0.0.5:7001)
+2026-12-18 06:44:55,820 peer INFO connected 671c0e08 (out 10.0.0.2:7001)
+2026-12-18 06:44:56,799 peer INFO connected d1be67b2 (out 10.0.0.3:7001)
+2026-12-18 06:45:02,013 peer INFO connected 752c9fcd (out 10.0.0.1:7001)
+2026-12-18 06:45:04,780 peer WARNING peer 671c0e08 dead (reset), released 1 blocks
+2026-12-18 06:45:10,249 peer INFO connected 671c0e08 (in 10.0.0.2:37122)
+2026-12-18 06:45:13,863 peer WARNING peer d1be67b2 dead (reset), released 0 blocks
+2026-12-18 06:45:19,178 peer INFO connected d1be67b2 (in 10.0.0.3:35838)
+2026-12-18 06:45:23,385 peer WARNING peer 671c0e08 dead (reset), released 8 blocks
+2026-12-18 06:45:28,992 peer INFO connected 671c0e08 (in 10.0.0.2:34786)
+2026-12-18 06:45:35,595 peer WARNING peer 752c9fcd dead (timeout), released 8 blocks
+2026-12-18 06:45:39,872 peer WARNING peer 01e9f92e dead (timeout), released 8 blocks
+2026-12-18 06:45:44,219 peer INFO connected 01e9f92e (in 10.0.0.5:43656)
+2026-12-18 06:45:44,252 peer WARNING peer 671c0e08 dead (timeout), released 8 blocks
+2026-12-18 06:45:44,867 peer INFO connected 752c9fcd (out 10.0.0.1:7001)
+2026-12-18 06:45:45,706 peer INFO connected 671c0e08 (in 10.0.0.2:52426)
+2026-12-18 06:45:47,814 peer WARNING peer d1be67b2 dead (timeout), released 6 blocks
+2026-12-18 06:45:52,940 peer INFO connected d1be67b2 (in 10.0.0.3:48408)
+2026-12-18 06:45:56,393 peer WARNING peer 01e9f92e dead (reset), released 0 blocks
+2026-12-18 06:45:58,819 peer INFO connected 01e9f92e (in 10.0.0.5:38460)
+2026-12-18 06:46:02,564 peer WARNING peer d1be67b2 dead (reset), released 0 blocks
+2026-12-18 06:46:06,373 peer WARNING peer 671c0e08 dead (reset), released 5 blocks
+2026-12-18 06:46:07,005 peer INFO connected d1be67b2 (out 10.0.0.3:7001)
+2026-12-18 06:46:08,985 peer INFO connected 671c0e08 (in 10.0.0.2:54020)
+2026-12-18 06:46:13,885 peer WARNING peer 671c0e08 dead (reset), released 0 blocks
+2026-12-18 06:46:19,298 peer INFO connected 671c0e08 (in 10.0.0.2:41668)
+2026-12-18 06:46:28,270 peer WARNING peer 671c0e08 dead (timeout), released 8 blocks
+2026-12-18 06:46:34,101 peer INFO connected 671c0e08 (in 10.0.0.2:57058)
+2026-12-18 06:46:38,130 peer WARNING peer 01e9f92e dead (reset), released 0 blocks
+2026-12-18 06:46:40,617 peer WARNING peer 752c9fcd dead (timeout), released 8 blocks
+2026-12-18 06:46:41,228 peer INFO connected 01e9f92e (out 10.0.0.5:7001)
+2026-12-18 06:46:42,955 peer WARNING peer 671c0e08 dead (timeout), released 8 blocks
+2026-12-18 06:46:43,576 peer INFO connected 752c9fcd (out 10.0.0.1:7001)
+2026-12-18 06:46:48,782 peer INFO connected 671c0e08 (out 10.0.0.2:7001)
+2026-12-18 06:46:51,625 peer WARNING peer 01e9f92e dead (reset), released 0 blocks
+2026-12-18 06:46:53,261 peer INFO connected 01e9f92e (out 10.0.0.5:7001)
+2026-12-18 06:46:54,029 peer WARNING peer 752c9fcd dead (timeout), released 8 blocks
+2026-12-18 06:46:59,987 peer INFO connected 752c9fcd (out 10.0.0.1:7001)
+2026-12-18 06:47:05,595 peer WARNING peer 752c9fcd dead (timeout), released 8 blocks
+2026-12-18 06:47:11,430 peer INFO connected 752c9fcd (out 10.0.0.1:7001)
+2026-12-18 06:47:17,051 peer WARNING peer 671c0e08 dead (timeout), released 2 blocks
+2026-12-18 06:47:22,886 peer INFO connected 671c0e08 (out 10.0.0.2:7001)
+2026-12-18 06:47:24,382 peer WARNING peer d1be67b2 dead (timeout), released 0 blocks
+2026-12-18 06:47:26,184 peer WARNING peer 671c0e08 dead (reset), released 0 blocks
+2026-12-18 06:47:28,838 peer INFO connected d1be67b2 (in 10.0.0.3:34102)
+2026-12-18 06:47:32,037 peer INFO connected 671c0e08 (out 10.0.0.2:7001)
+2026-12-18 06:47:32,867 peer WARNING peer 752c9fcd dead (timeout), released 8 blocks
+2026-12-18 06:47:36,519 peer WARNING peer 01e9f92e dead (reset), released 0 blocks
+2026-12-18 06:47:37,134 peer INFO connected 752c9fcd (out 10.0.0.1:7001)
+2026-12-18 06:47:40,794 peer WARNING peer 671c0e08 dead (reset), released 0 blocks
+2026-12-18 06:47:44,037 peer INFO connected 01e9f92e (in 10.0.0.5:50044)
+2026-12-18 06:47:45,543 peer WARNING peer d1be67b2 dead (timeout), released 0 blocks
+2026-12-18 06:47:46,174 peer INFO connected 671c0e08 (out 10.0.0.2:7001)
+2026-12-18 06:47:47,058 peer INFO download complete in 237.48 s, file SHA-256 OK; now seeding
+2026-12-18 06:47:52,808 peer WARNING peer 752c9fcd dead (reset), released 0 blocks
+2026-12-18 06:47:52,913 peer WARNING peer 671c0e08 dead (reset), released 0 blocks

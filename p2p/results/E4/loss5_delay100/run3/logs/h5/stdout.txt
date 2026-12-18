@@ -1,0 +1,236 @@
+2026-12-18 11:39:58,522 peer INFO leecher 05d517c6 listening on port 7001 (0/20 pieces)
+2026-12-18 11:40:00,917 peer INFO connected 9dde7ae3 (out 10.0.0.1:7001)
+2026-12-18 11:40:00,983 peer INFO connected 33f26c37 (out 10.0.0.3:7001)
+2026-12-18 11:40:01,253 peer INFO connected 122937eb (in 10.0.0.2:54836)
+2026-12-18 11:40:02,234 peer INFO connected 122937eb (out 10.0.0.2:7001)
+2026-12-18 11:40:02,501 peer WARNING peer 9dde7ae3 dead (timeout), released 0 blocks
+2026-12-18 11:40:03,899 peer INFO connected 8ee53814 (in 10.0.0.4:53486)
+2026-12-18 11:40:04,783 peer INFO connected 9dde7ae3 (out 10.0.0.1:7001)
+2026-12-18 11:40:05,646 peer WARNING peer 122937eb dead (reset), released 0 blocks
+2026-12-18 11:40:07,058 peer INFO connected 122937eb (in 10.0.0.2:41102)
+2026-12-18 11:40:07,586 peer WARNING peer 33f26c37 dead (timeout), released 0 blocks
+2026-12-18 11:40:10,838 peer WARNING peer 8ee53814 dead (reset), released 0 blocks
+2026-12-18 11:40:12,056 peer INFO connected 33f26c37 (out 10.0.0.3:7001)
+2026-12-18 11:40:13,478 peer INFO connected 8ee53814 (in 10.0.0.4:38642)
+2026-12-18 11:40:15,421 peer WARNING peer 33f26c37 dead (reset), released 0 blocks
+2026-12-18 11:40:16,100 peer WARNING peer 122937eb dead (timeout), released 8 blocks
+2026-12-18 11:40:18,029 peer WARNING peer 8ee53814 dead (reset), released 0 blocks
+2026-12-18 11:40:18,650 peer INFO connected 122937eb (in 10.0.0.2:42808)
+2026-12-18 11:40:18,659 peer INFO connected 33f26c37 (out 10.0.0.3:7001)
+2026-12-18 11:40:19,052 peer WARNING peer 122937eb dead (reset), released 0 blocks
+2026-12-18 11:40:19,168 peer INFO connected 122937eb (out 10.0.0.2:7001)
+2026-12-18 11:40:19,756 peer INFO connected 8ee53814 (in 10.0.0.4:56216)
+2026-12-18 11:40:20,533 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:40:23,483 peer WARNING peer 33f26c37 dead (timeout), released 0 blocks
+2026-12-18 11:40:26,074 peer WARNING peer 122937eb dead (reset), released 0 blocks
+2026-12-18 11:40:27,284 peer INFO connected 33f26c37 (in 10.0.0.3:60218)
+2026-12-18 11:40:28,367 peer WARNING peer 33f26c37 dead (reset), released 0 blocks
+2026-12-18 11:40:28,370 peer INFO connected 33f26c37 (out 10.0.0.3:7001)
+2026-12-18 11:40:29,303 peer WARNING peer 9dde7ae3 dead (timeout), released 8 blocks
+2026-12-18 11:40:31,353 peer INFO connected 122937eb (in 10.0.0.2:50744)
+2026-12-18 11:40:32,883 peer WARNING peer 122937eb dead (timeout), released 0 blocks
+2026-12-18 11:40:33,437 peer WARNING peer 8ee53814 dead (reset), released 0 blocks
+2026-12-18 11:40:34,112 peer INFO connected 9dde7ae3 (out 10.0.0.1:7001)
+2026-12-18 11:40:35,451 peer INFO connected 122937eb (in 10.0.0.2:50754)
+2026-12-18 11:40:36,573 peer INFO connected 8ee53814 (in 10.0.0.4:40432)
+2026-12-18 11:40:37,838 peer WARNING peer 122937eb dead (timeout), released 8 blocks
+2026-12-18 11:40:38,361 peer WARNING peer 33f26c37 dead (timeout), released 0 blocks
+2026-12-18 11:40:38,571 peer WARNING peer 8ee53814 dead (timeout), released 0 blocks
+2026-12-18 11:40:39,319 peer WARNING peer 9dde7ae3 dead (timeout), released 8 blocks
+2026-12-18 11:40:40,078 peer INFO connected 122937eb (out 10.0.0.2:7001)
+2026-12-18 11:40:42,864 peer INFO connected 33f26c37 (out 10.0.0.3:7001)
+2026-12-18 11:40:43,136 peer INFO connected 9dde7ae3 (out 10.0.0.1:7001)
+2026-12-18 11:40:43,268 peer WARNING peer 33f26c37 dead (reset), released 8 blocks
+2026-12-18 11:40:43,322 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:40:44,517 peer INFO connected 33f26c37 (in 10.0.0.3:43628)
+2026-12-18 11:40:47,549 peer WARNING peer 122937eb dead (timeout), released 8 blocks
+2026-12-18 11:40:49,278 peer WARNING peer 8ee53814 dead (reset), released 8 blocks
+2026-12-18 11:40:50,564 peer WARNING peer 9dde7ae3 dead (reset), released 8 blocks
+2026-12-18 11:40:50,779 peer INFO connected 122937eb (out 10.0.0.2:7001)
+2026-12-18 11:40:51,265 peer INFO connected 8ee53814 (in 10.0.0.4:57488)
+2026-12-18 11:40:54,165 peer WARNING peer 8ee53814 dead (reset), released 0 blocks
+2026-12-18 11:40:55,707 peer WARNING peer 122937eb dead (reset), released 0 blocks
+2026-12-18 11:40:56,520 peer WARNING peer 33f26c37 dead (timeout), released 8 blocks
+2026-12-18 11:40:57,946 peer INFO connected 122937eb (out 10.0.0.2:7001)
+2026-12-18 11:40:57,948 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:40:59,618 peer INFO connected 33f26c37 (out 10.0.0.3:7001)
+2026-12-18 11:41:02,334 peer WARNING peer 122937eb dead (timeout), released 0 blocks
+2026-12-18 11:41:02,528 peer WARNING peer 8ee53814 dead (reset), released 8 blocks
+2026-12-18 11:41:04,548 peer INFO connected 122937eb (in 10.0.0.2:43250)
+2026-12-18 11:41:04,550 peer INFO connected 122937eb (out 10.0.0.2:7001)
+2026-12-18 11:41:05,613 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:41:08,181 peer WARNING peer 33f26c37 dead (reset), released 0 blocks
+2026-12-18 11:41:14,407 peer INFO connected 33f26c37 (in 10.0.0.3:48180)
+2026-12-18 11:41:14,813 peer WARNING peer 33f26c37 dead (reset), released 0 blocks
+2026-12-18 11:41:14,814 peer INFO connected 33f26c37 (out 10.0.0.3:7001)
+2026-12-18 11:41:17,047 peer WARNING peer 8ee53814 dead (reset), released 8 blocks
+2026-12-18 11:41:18,881 peer INFO connected 8ee53814 (in 10.0.0.4:51312)
+2026-12-18 11:41:21,748 peer WARNING peer 122937eb dead (reset), released 8 blocks
+2026-12-18 11:41:25,825 peer WARNING peer 8ee53814 dead (timeout), released 8 blocks
+2026-12-18 11:41:26,990 peer WARNING peer 33f26c37 dead (timeout), released 8 blocks
+2026-12-18 11:41:28,109 peer INFO connected 122937eb (out 10.0.0.2:7001)
+2026-12-18 11:41:28,415 peer INFO connected 33f26c37 (in 10.0.0.3:56290)
+2026-12-18 11:41:29,771 peer INFO connected 8ee53814 (in 10.0.0.4:39512)
+2026-12-18 11:41:33,832 peer WARNING peer 122937eb dead (reset), released 5 blocks
+2026-12-18 11:41:34,646 peer WARNING peer 8ee53814 dead (reset), released 8 blocks
+2026-12-18 11:41:35,432 peer INFO connected 122937eb (in 10.0.0.2:39350)
+2026-12-18 11:41:36,943 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:41:42,674 peer WARNING peer 33f26c37 dead (timeout), released 0 blocks
+2026-12-18 11:41:42,699 peer WARNING peer 122937eb dead (reset), released 0 blocks
+2026-12-18 11:41:43,416 peer WARNING peer 8ee53814 dead (reset), released 8 blocks
+2026-12-18 11:41:44,102 peer INFO connected 122937eb (in 10.0.0.2:54870)
+2026-12-18 11:41:45,151 peer INFO connected 33f26c37 (out 10.0.0.3:7001)
+2026-12-18 11:41:45,903 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:41:49,541 peer WARNING peer 33f26c37 dead (timeout), released 0 blocks
+2026-12-18 11:41:50,447 peer WARNING peer 122937eb dead (reset), released 0 blocks
+2026-12-18 11:41:51,944 peer INFO connected 122937eb (in 10.0.0.2:57076)
+2026-12-18 11:41:52,194 peer WARNING peer 8ee53814 dead (timeout), released 1 blocks
+2026-12-18 11:41:52,272 peer INFO connected 33f26c37 (out 10.0.0.3:7001)
+2026-12-18 11:41:57,770 peer WARNING peer 33f26c37 dead (timeout), released 0 blocks
+2026-12-18 11:41:59,336 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:41:59,815 peer INFO connected 33f26c37 (out 10.0.0.3:7001)
+2026-12-18 11:42:01,706 peer WARNING peer 122937eb dead (reset), released 0 blocks
+2026-12-18 11:42:03,430 peer WARNING peer 8ee53814 dead (timeout), released 0 blocks
+2026-12-18 11:42:04,111 peer INFO connected 122937eb (in 10.0.0.2:55370)
+2026-12-18 11:42:04,242 peer WARNING peer 33f26c37 dead (reset), released 0 blocks
+2026-12-18 11:42:04,649 peer WARNING peer 122937eb dead (reset), released 0 blocks
+2026-12-18 11:42:05,160 peer INFO connected 122937eb (out 10.0.0.2:7001)
+2026-12-18 11:42:05,553 peer INFO connected 8ee53814 (in 10.0.0.4:34656)
+2026-12-18 11:42:05,653 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:42:07,234 peer WARNING peer 8ee53814 dead (reset), released 0 blocks
+2026-12-18 11:42:07,746 peer INFO connected 33f26c37 (out 10.0.0.3:7001)
+2026-12-18 11:42:08,355 peer WARNING peer 122937eb dead (timeout), released 8 blocks
+2026-12-18 11:42:08,455 peer INFO connected 9dde7ae3 (out 10.0.0.1:7001)
+2026-12-18 11:42:10,081 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:42:12,636 peer INFO connected 122937eb (in 10.0.0.2:34230)
+2026-12-18 11:42:12,860 peer WARNING peer 8ee53814 dead (timeout), released 8 blocks
+2026-12-18 11:42:13,763 peer WARNING peer 33f26c37 dead (reset), released 0 blocks
+2026-12-18 11:42:15,134 peer INFO connected 8ee53814 (in 10.0.0.4:38760)
+2026-12-18 11:42:15,343 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:42:15,494 peer INFO connected 33f26c37 (in 10.0.0.3:55638)
+2026-12-18 11:42:17,087 peer WARNING peer 122937eb dead (reset), released 8 blocks
+2026-12-18 11:42:17,448 peer WARNING peer 33f26c37 dead (timeout), released 0 blocks
+2026-12-18 11:42:17,727 peer INFO connected 122937eb (in 10.0.0.2:47596)
+2026-12-18 11:42:20,620 peer INFO connected 33f26c37 (out 10.0.0.3:7001)
+2026-12-18 11:42:21,031 peer WARNING peer 9dde7ae3 dead (timeout), released 8 blocks
+2026-12-18 11:42:21,742 peer WARNING peer 122937eb dead (timeout), released 8 blocks
+2026-12-18 11:42:23,105 peer WARNING peer 8ee53814 dead (reset), released 8 blocks
+2026-12-18 11:42:23,900 peer INFO connected 122937eb (in 10.0.0.2:47602)
+2026-12-18 11:42:24,315 peer INFO connected 122937eb (out 10.0.0.2:7001)
+2026-12-18 11:42:24,318 peer INFO connected 9dde7ae3 (out 10.0.0.1:7001)
+2026-12-18 11:42:25,778 peer WARNING peer 33f26c37 dead (timeout), released 0 blocks
+2026-12-18 11:42:29,231 peer INFO connected 33f26c37 (in 10.0.0.3:55234)
+2026-12-18 11:42:29,445 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:42:29,631 peer WARNING peer 9dde7ae3 dead (timeout), released 8 blocks
+2026-12-18 11:42:29,853 peer WARNING peer 8ee53814 dead (reset), released 8 blocks
+2026-12-18 11:42:31,873 peer INFO connected 9dde7ae3 (out 10.0.0.1:7001)
+2026-12-18 11:42:32,853 peer WARNING peer 122937eb dead (reset), released 8 blocks
+2026-12-18 11:42:32,908 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:42:34,301 peer WARNING peer 33f26c37 dead (timeout), released 0 blocks
+2026-12-18 11:42:35,511 peer INFO connected 122937eb (out 10.0.0.2:7001)
+2026-12-18 11:42:38,590 peer INFO connected 33f26c37 (in 10.0.0.3:35732)
+2026-12-18 11:42:39,071 peer WARNING peer 8ee53814 dead (timeout), released 5 blocks
+2026-12-18 11:42:42,410 peer INFO connected 8ee53814 (in 10.0.0.4:49844)
+2026-12-18 11:42:43,327 peer WARNING peer 122937eb dead (timeout), released 5 blocks
+2026-12-18 11:42:47,985 peer WARNING peer 33f26c37 dead (timeout), released 0 blocks
+2026-12-18 11:42:48,407 peer INFO connected 122937eb (in 10.0.0.2:35138)
+2026-12-18 11:42:50,075 peer WARNING peer 9dde7ae3 dead (timeout), released 8 blocks
+2026-12-18 11:42:51,102 peer WARNING peer 8ee53814 dead (timeout), released 5 blocks
+2026-12-18 11:42:51,293 peer INFO connected 33f26c37 (out 10.0.0.3:7001)
+2026-12-18 11:42:52,317 peer INFO connected 9dde7ae3 (out 10.0.0.1:7001)
+2026-12-18 11:42:54,561 peer WARNING peer 122937eb dead (timeout), released 8 blocks
+2026-12-18 11:42:55,782 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:42:57,845 peer INFO connected 122937eb (in 10.0.0.2:38906)
+2026-12-18 11:43:00,894 peer WARNING peer 8ee53814 dead (timeout), released 0 blocks
+2026-12-18 11:43:01,001 peer WARNING peer 122937eb dead (timeout), released 8 blocks
+2026-12-18 11:43:01,203 peer WARNING peer 33f26c37 dead (timeout), released 0 blocks
+2026-12-18 11:43:03,088 peer INFO connected 122937eb (in 10.0.0.2:38922)
+2026-12-18 11:43:03,216 peer INFO connected 122937eb (out 10.0.0.2:7001)
+2026-12-18 11:43:03,218 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:43:03,604 peer INFO connected 33f26c37 (in 10.0.0.3:38604)
+2026-12-18 11:43:04,010 peer WARNING peer 33f26c37 dead (reset), released 0 blocks
+2026-12-18 11:43:04,116 peer INFO connected 33f26c37 (out 10.0.0.3:7001)
+2026-12-18 11:43:07,332 peer WARNING peer 8ee53814 dead (timeout), released 0 blocks
+2026-12-18 11:43:08,356 peer WARNING peer 9dde7ae3 dead (timeout), released 8 blocks
+2026-12-18 11:43:09,265 peer WARNING peer 33f26c37 dead (timeout), released 0 blocks
+2026-12-18 11:43:09,573 peer INFO connected 8ee53814 (in 10.0.0.4:36692)
+2026-12-18 11:43:11,091 peer INFO connected 9dde7ae3 (out 10.0.0.1:7001)
+2026-12-18 11:43:13,579 peer INFO connected 33f26c37 (in 10.0.0.3:36108)
+2026-12-18 11:43:13,587 peer WARNING peer 8ee53814 dead (timeout), released 0 blocks
+2026-12-18 11:43:15,111 peer WARNING peer 9dde7ae3 dead (timeout), released 8 blocks
+2026-12-18 11:43:15,821 peer INFO connected 8ee53814 (in 10.0.0.4:36700)
+2026-12-18 11:43:16,430 peer WARNING peer 122937eb dead (timeout), released 7 blocks
+2026-12-18 11:43:18,694 peer INFO connected 9dde7ae3 (out 10.0.0.1:7001)
+2026-12-18 11:43:18,703 peer WARNING peer 33f26c37 dead (reset), released 8 blocks
+2026-12-18 11:43:18,859 peer WARNING peer 8ee53814 dead (timeout), released 7 blocks
+2026-12-18 11:43:19,208 peer INFO connected 122937eb (out 10.0.0.2:7001)
+2026-12-18 11:43:20,953 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:43:20,955 peer INFO connected 33f26c37 (out 10.0.0.3:7001)
+2026-12-18 11:43:23,420 peer WARNING peer 122937eb dead (reset), released 0 blocks
+2026-12-18 11:43:24,565 peer INFO connected 122937eb (in 10.0.0.2:56216)
+2026-12-18 11:43:25,453 peer WARNING peer 8ee53814 dead (timeout), released 0 blocks
+2026-12-18 11:43:27,735 peer INFO connected 8ee53814 (in 10.0.0.4:48386)
+2026-12-18 11:43:28,958 peer WARNING peer 122937eb dead (reset), released 0 blocks
+2026-12-18 11:43:30,659 peer WARNING peer 9dde7ae3 dead (timeout), released 8 blocks
+2026-12-18 11:43:30,965 peer WARNING peer 8ee53814 dead (timeout), released 1 blocks
+2026-12-18 11:43:32,881 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:43:32,884 peer INFO connected 9dde7ae3 (out 10.0.0.1:7001)
+2026-12-18 11:43:35,708 peer WARNING peer 8ee53814 dead (timeout), released 0 blocks
+2026-12-18 11:43:36,369 peer WARNING peer 33f26c37 dead (reset), released 1 blocks
+2026-12-18 11:43:37,712 peer WARNING tracker unreachable: timed out
+2026-12-18 11:43:38,936 peer INFO connected 33f26c37 (out 10.0.0.3:7001)
+2026-12-18 11:43:38,940 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:43:40,476 peer INFO connected 122937eb (out 10.0.0.2:7001)
+2026-12-18 11:43:41,534 peer WARNING peer 122937eb dead (reset), released 0 blocks
+2026-12-18 11:43:42,954 peer WARNING peer 8ee53814 dead (reset), released 0 blocks
+2026-12-18 11:43:43,180 peer WARNING peer 9dde7ae3 dead (timeout), released 8 blocks
+2026-12-18 11:43:43,800 peer WARNING peer 33f26c37 dead (reset), released 0 blocks
+2026-12-18 11:43:44,186 peer INFO connected 122937eb (out 10.0.0.2:7001)
+2026-12-18 11:43:45,192 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:43:45,196 peer INFO connected 9dde7ae3 (out 10.0.0.1:7001)
+2026-12-18 11:43:49,871 peer INFO connected 33f26c37 (in 10.0.0.3:41424)
+2026-12-18 11:43:52,842 peer WARNING peer 9dde7ae3 dead (timeout), released 8 blocks
+2026-12-18 11:43:53,967 peer WARNING peer 122937eb dead (reset), released 8 blocks
+2026-12-18 11:43:55,472 peer INFO connected 9dde7ae3 (out 10.0.0.1:7001)
+2026-12-18 11:43:56,991 peer WARNING peer 9dde7ae3 dead (timeout), released 8 blocks
+2026-12-18 11:43:57,237 peer INFO connected 122937eb (in 10.0.0.2:57876)
+2026-12-18 11:43:57,815 peer WARNING peer 8ee53814 dead (reset), released 8 blocks
+2026-12-18 11:44:00,687 peer WARNING peer 33f26c37 dead (reset), released 8 blocks
+2026-12-18 11:44:01,919 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:44:02,304 peer INFO connected 33f26c37 (in 10.0.0.3:43056)
+2026-12-18 11:44:06,246 peer WARNING peer 122937eb dead (timeout), released 7 blocks
+2026-12-18 11:44:07,340 peer INFO connected 9dde7ae3 (out 10.0.0.1:7001)
+2026-12-18 11:44:08,356 peer INFO connected 122937eb (out 10.0.0.2:7001)
+2026-12-18 11:44:08,958 peer WARNING peer 33f26c37 dead (reset), released 8 blocks
+2026-12-18 11:44:09,859 peer WARNING peer 122937eb dead (timeout), released 0 blocks
+2026-12-18 11:44:09,961 peer WARNING peer 8ee53814 dead (timeout), released 8 blocks
+2026-12-18 11:44:11,183 peer INFO connected 33f26c37 (out 10.0.0.3:7001)
+2026-12-18 11:44:12,174 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:44:13,001 peer WARNING peer 9dde7ae3 dead (timeout), released 8 blocks
+2026-12-18 11:44:16,956 peer WARNING peer 8ee53814 dead (timeout), released 8 blocks
+2026-12-18 11:44:18,462 peer INFO connected 122937eb (in 10.0.0.2:56666)
+2026-12-18 11:44:19,444 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:44:19,445 peer INFO connected 9dde7ae3 (out 10.0.0.1:7001)
+2026-12-18 11:44:21,433 peer WARNING peer 9dde7ae3 dead (reset), released 8 blocks
+2026-12-18 11:44:22,854 peer WARNING peer 33f26c37 dead (timeout), released 0 blocks
+2026-12-18 11:44:24,069 peer INFO connected 9dde7ae3 (out 10.0.0.1:7001)
+2026-12-18 11:44:26,219 peer INFO connected 33f26c37 (in 10.0.0.3:37776)
+2026-12-18 11:44:27,528 peer WARNING peer 122937eb dead (reset), released 8 blocks
+2026-12-18 11:44:28,658 peer WARNING peer 33f26c37 dead (reset), released 0 blocks
+2026-12-18 11:44:28,940 peer INFO connected 122937eb (in 10.0.0.2:40456)
+2026-12-18 11:44:30,923 peer INFO connected 33f26c37 (out 10.0.0.3:7001)
+2026-12-18 11:44:32,477 peer WARNING peer 9dde7ae3 dead (timeout), released 8 blocks
+2026-12-18 11:44:32,913 peer WARNING peer 33f26c37 dead (reset), released 0 blocks
+2026-12-18 11:44:34,711 peer INFO connected 9dde7ae3 (out 10.0.0.1:7001)
+2026-12-18 11:44:34,735 peer INFO connected 33f26c37 (in 10.0.0.3:37784)
+2026-12-18 11:44:34,963 peer WARNING peer 8ee53814 dead (timeout), released 0 blocks
+2026-12-18 11:44:36,966 peer WARNING peer 122937eb dead (reset), released 8 blocks
+2026-12-18 11:44:38,186 peer INFO connected 8ee53814 (out 10.0.0.4:7001)
+2026-12-18 11:44:39,295 peer INFO connected 122937eb (in 10.0.0.2:46068)
+2026-12-18 11:44:42,088 peer WARNING peer 33f26c37 dead (timeout), released 0 blocks
+2026-12-18 11:44:43,297 peer INFO download complete in 284.78 s, file SHA-256 OK; now seeding
+2026-12-18 11:44:44,317 peer INFO connected 33f26c37 (in 10.0.0.3:49858)
+2026-12-18 11:44:45,198 peer WARNING peer 122937eb dead (reset), released 0 blocks
+2026-12-18 11:44:45,766 peer WARNING peer 8ee53814 dead (timeout), released 0 blocks
+2026-12-18 11:44:46,224 peer WARNING peer 9dde7ae3 dead (reset), released 0 blocks
+2026-12-18 11:44:50,184 peer WARNING peer 33f26c37 dead (reset), released 0 blocks

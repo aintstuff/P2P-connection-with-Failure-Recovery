@@ -1,0 +1,8 @@
+2026-12-18 06:23:27,236 peer INFO leecher babaead3 listening on port 7001 (0/20 pieces)
+2026-12-18 06:23:27,246 peer INFO connected f26b34ea (out 10.0.0.1:7001)
+2026-12-18 06:23:27,257 peer INFO connected 30c9cf5e (in 10.0.0.3:36274)
+2026-12-18 06:23:27,276 peer INFO connected 1d6739c2 (in 10.0.0.4:41416)
+2026-12-18 06:23:27,289 peer INFO connected c6e89328 (in 10.0.0.5:40266)
+2026-12-18 06:23:40,128 peer INFO download complete in 12.89 s, file SHA-256 OK; now seeding
+2026-12-18 06:23:44,850 peer WARNING peer f26b34ea dead (reset), released 0 blocks
+2026-12-18 06:23:44,851 peer WARNING tracker unreachable: [Errno 111] Connection refused

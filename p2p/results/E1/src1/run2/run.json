@@ -1,0 +1,44 @@
+{
+ "exp": "E1",
+ "variant": "src1",
+ "run": 2,
+ "backend": "mininet",
+ "scenario": {
+  "exp": "E1",
+  "variant": "src1",
+  "seeders": 1,
+  "corrupt_seeders": 0,
+  "leechers": 1,
+  "http_clients": 0,
+  "policy": "rarest",
+  "corrupt_rate": 0.1,
+  "link": {},
+  "failure": null,
+  "allow_incomplete": false,
+  "mininet_only": false,
+  "pcap": false,
+  "size_mb": null,
+  "runs": null
+ },
+ "roles": {
+  "h1": "seeder",
+  "h2": "leecher"
+ },
+ "victim": null,
+ "size_mb": 50,
+ "upload_limit": 1250000,
+ "link_bw": 100,
+ "status": "complete",
+ "retransmissions": 0,
+ "file_len": 52428800,
+ "num_pieces": 100,
+ "piece_length": 524288,
+ "ips": {
+  "h1": "10.0.0.1",
+  "h2": "10.0.0.2"
+ },
+ "duration": 42.128,
+ "completed": [
+  "h2"
+ ]
+}

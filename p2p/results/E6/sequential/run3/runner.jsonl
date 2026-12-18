@@ -1,0 +1,3 @@
+{"t":0.5342,"wall":1797574788.0308,"node":"runner","event":"run_start","hosts":{"h1":"seeder","h2":"leecher","h3":"leecher","h4":"leecher","h5":"leecher"}}
+{"t":45.8632,"wall":1797574833.3598,"node":"runner","event":"kill","target":"h1","victim_node":"13c58fa1","mode":"crash","method":"kill9","victim_have":100,"num_pieces":100,"union":0.31}
+{"t":70.4135,"wall":1797574857.9101,"node":"runner","event":"run_end","status":"stalled"}

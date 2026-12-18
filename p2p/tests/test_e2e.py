@@ -1,12 +1,14 @@
 """End-to-end: tracker + seeder + 2 leechers as real processes on localhost.
-A leecher is hard-killed mid-transfer; the survivor must still complete with a
-correct file hash, and log the failure. Takes ~10 s. Skip with P2P_SKIP_E2E=1."""
+A leecher is hard-killed (crash) or frozen with SIGSTOP (silent failure, POSIX
+only) mid-transfer; the survivor must still complete with a correct file hash,
+and log the failure. Takes ~20 s. Skip with P2P_SKIP_E2E=1."""
 
 import glob
 import hashlib
 import json
 import os
 import shutil
+import signal
 import socket
 import subprocess
 import sys
@@ -50,6 +52,59 @@ class TestEndToEnd(unittest.TestCase):
                              stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         self.procs.append(p)
         return p
+
+    def start_swarm(self):
+        """tracker + seeder + 2 leechers; returns (src, logs, victim)."""
+        src = os.path.join(self.d, "f.bin")
+        with open(src, "wb") as f:
+            f.write(os.urandom(4 * 524288 + 1234))
+        tport = free_port()
+        subprocess.check_call([sys.executable, "chunker.py", "create", src, "--tracker",
+                               f"127.0.0.1:{tport}"], cwd=ROOT, stdout=subprocess.DEVNULL)
+        logs = os.path.join(self.d, "logs")
+        meta = src + ".meta"
+        lim = "500000"
+        self.spawn("tracker.py", "--host", "127.0.0.1", "--port", str(tport))
+        time.sleep(0.5)
+        self.spawn("peer.py", "seed", "--meta", meta, "--file", src, "--upload-limit", lim,
+                   "--log-dir", logs)
+        time.sleep(0.5)
+        victim = self.spawn("peer.py", "leech", "--meta", meta, "--out", os.path.join(self.d, "a"),
+                            "--upload-limit", lim, "--log-dir", logs)
+        self.spawn("peer.py", "leech", "--meta", meta, "--out", os.path.join(self.d, "b"),
+                   "--upload-limit", lim, "--log-dir", logs)
+        return src, logs, victim
+
+    @unittest.skipUnless(hasattr(signal, "SIGSTOP"), "needs POSIX signals")
+    def test_leecher_freeze_detected_by_heartbeat(self):
+        """Silent failure: SIGSTOP leaves the socket open, so no EOF arrives. Only the
+        PEER_TIMEOUT heartbeat rule can detect it (SPEC 5), in about 1.5 s."""
+        src, logs, victim = self.start_swarm()
+        time.sleep(2.0)
+        frozen_at = time.time()
+        os.kill(victim.pid, signal.SIGSTOP)
+        try:
+            deadline = time.time() + 40
+            done = None
+            while time.time() < deadline and done is None:
+                time.sleep(0.25)
+                for node, evs in events(logs).items():
+                    if any(e["event"] == "complete" for e in evs) \
+                            and any(e["event"] == "start" and e.get("role") == "leecher" for e in evs):
+                        done = node
+            self.assertIsNotNone(done, "survivor did not complete")
+            evs = events(logs)[done]
+            self.assertTrue(next(e for e in evs if e["event"] == "complete")["file_hash_ok"])
+            # the frozen leecher can only have been detected by the heartbeat timeout
+            dead = [e for e in evs if e["event"] == "peer_dead" and e["wall"] >= frozen_at]
+            self.assertTrue(dead, "freeze was not detected")
+            timeouts = [e for e in dead if e.get("reason") == "timeout"]
+            self.assertTrue(timeouts, f"expected reason=timeout, got {[e.get('reason') for e in dead]}")
+            detect = timeouts[0]["wall"] - frozen_at
+            self.assertLess(detect, 3.0, f"detection took {detect:.2f} s (PEER_TIMEOUT is 1.5 s)")
+            self.assertGreater(detect, 1.0, f"detected after {detect:.2f} s, before PEER_TIMEOUT")
+        finally:
+            os.kill(victim.pid, signal.SIGCONT)
 
     def test_leecher_crash_survivor_completes(self):
         src = os.path.join(self.d, "f.bin")

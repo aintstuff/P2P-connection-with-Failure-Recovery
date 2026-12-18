@@ -1,0 +1,1 @@
+matplotlib>=3.7   # analysis only (bench/analyze.py); runtime is standard library only

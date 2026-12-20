@@ -3,6 +3,15 @@
 Length: about 8 minutes. Everything runs on the Ubuntu VM from the `p2p/` directory.
 Speaker labels are suggestions; swap them to match who presents which part.
 
+## Recording the video: automatic runner
+
+`sudo python3 demo/run_demo.py` (from `p2p/`) does step 0 and runs scenes 2 to 6 by
+itself, with a banner per scene and Enter to move on. It waits until h2 has 30% before
+the crash, so the kill and freeze always land mid-download. For the video the upload limit
+is 3.2 Mbit/s per peer (`--rate 400000`) so the download lasts about 2.5 minutes; say
+"3.2 Mbit/s" instead of "10 Mbit/s" when using it. Run `python3 demo/progress.py
+/tmp/demo_logs` in a second terminal once the first banner shows.
+
 ## 0. Before recording (not shown)
 
 ```bash
